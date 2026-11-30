@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T15:04:35Z",
+  "updatedAt": "2026-11-30T19:06:50Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -408,6 +408,85 @@
         "displayName": "Concord, NH • 03303",
         "latitude": 43.2817,
         "longitude": -71.6595,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Select Board": [
+          "select board",
+          "selectmen"
+        ],
+        "School Board": [
+          "school"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Budget": [
+          "budget"
+        ]
+      },
+      "boardOrder": [
+        "Select Board",
+        "School Board",
+        "Planning",
+        "Budget",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "inline",
+          "inlineItems": []
+        }
+      ]
+    },
+    {
+      "id": "new-town-nh-6",
+      "stationName": "Milford",
+      "shortBrandName": "CommunityTV",
+      "municipality": "Milford",
+      "state": "NH",
+      "zipCode": "03055",
+      "groupType": "municipal",
+      "tagline": "Local Government & Community Media",
+      "branding": {
+        "symbolName": "tv.fill",
+        "primaryHex": "#2B7DE9",
+        "secondaryHex": "#1E5BB8",
+        "ambientTopHex": "#122A4C",
+        "ambientMidHex": "#0B0D14",
+        "ambientBottomHex": "#0B0D14"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "Town of Milford, NH -",
+          "shortLabel": "LIVE",
+          "subtitle": "milford.nh.gov live",
+          "hlsURL": "https://reflect-milford-nh.cablecast.tv/live-4/live/stream-2/live.m3u8?clientId=1796065569302-MSIxn&sessionId=1796065569303-Df1qP&appId=web"
+        },
+        {
+          "id": "ch-2",
+          "name": "Town of Milford, NH -",
+          "shortLabel": "LIVE",
+          "subtitle": "milford.nh.gov live",
+          "hlsURL": "https://reflect-milford-nh.cablecast.tv/live-4/live/stream-2/audio.en.english.m3u8"
+        },
+        {
+          "id": "ch-3",
+          "name": "Town of Milford, NH -",
+          "shortLabel": "LIVE",
+          "subtitle": "milford.nh.gov live",
+          "hlsURL": "https://reflect-milford-nh.cablecast.tv/live-4/live/stream-2/subtitle.en.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "castus"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Milford, NH • 03055",
+        "latitude": 42.8285,
+        "longitude": -71.6606,
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
