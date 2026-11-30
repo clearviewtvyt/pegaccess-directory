@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T04:26:04Z",
+  "updatedAt": "2026-11-30T04:50:20Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -292,18 +292,18 @@
       "bulletinSubmissionURL": "https://www.lrpa.org"
     },
     {
-      "id": "new-town-nh-communitytv",
-      "stationName": "Test Town",
+      "id": "Portland-ME",
+      "stationName": "Portland Maine",
       "shortBrandName": "CommunityTV",
       "municipality": "New Town",
-      "state": "NH",
+      "state": "ME",
       "groupType": "municipal",
       "tagline": "Local Government & Community Media",
-      "websiteURL": "https://www.test.com",
+      "websiteURL": "https://www.portlandmaine.gov/",
       "contactEmail": "test@gmail.com",
       "branding": {
         "symbolName": "tv.fill",
-        "primaryHex": "#e92b2b",
+        "primaryHex": "#e9e22b",
         "secondaryHex": "#1E5BB8",
         "ambientTopHex": "#000000",
         "ambientMidHex": "#0B0D14",
@@ -323,18 +323,21 @@
         }
       ],
       "vodProvider": {
-        "type": "castus",
-        "tenantSlug": "gorhamme",
-        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/gorhamme/home/recent",
-        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/gorhamme/home/featured",
-        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
-        "archiveWebURL": "https://cloud.castus.tv/vod/gorhamme?page=HOME",
-        "requestHeaders": {
-          "Referer": "https://cloud.castus.tv/",
-          "Origin": "https://cloud.castus.tv"
-        }
+        "type": "civicClerk",
+        "tenantSlug": "portlandme",
+        "recentFeedURL": "https://portlandme.api.civicclerk.com/v1/Events?$top=35&$orderby=startDateTime%20desc",
+        "archiveWebURL": "https://portlandme.portal.civicclerk.com/"
       },
-      "calendarSources": [],
+      "calendarSources": [
+        {
+          "id": "portlandme-civicclerk",
+          "label": "New Town Public Meetings",
+          "subtitle": "Agendas, boards & committees",
+          "type": "civicClerk",
+          "url": "https://portlandme.portal.civicclerk.com/",
+          "webURL": "https://portlandme.portal.civicclerk.com/"
+        }
+      ],
       "weather": {
         "displayName": "New Town, NH",
         "latitude": 34.2356,
