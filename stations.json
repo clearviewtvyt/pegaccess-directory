@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:34:18Z",
+  "updatedAt": "2026-11-30T03:41:10Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -231,6 +231,13 @@
           "shortLabel": "LIVE",
           "subtitle": "Laconia Live 24/7",
           "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/lrpatv/live/ch2/video.m3u8"
+        },
+        {
+          "id": "ch-2",
+          "name": "Channel 1",
+          "shortLabel": "LIVE",
+          "subtitle": "Laconia Live 24/7",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/lrpatv/live/ch3/video.m3u8"
         }
       ],
       "vodProvider": {
