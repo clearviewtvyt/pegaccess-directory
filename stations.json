@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T01:00:00Z",
+  "updatedAt": "2026-11-30T03:23:24.686Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -72,14 +72,29 @@
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
-        "Selectmen": ["selectmen", "select board", "bos"],
-        "Planning": ["planning"],
-        "School": ["school", "sau 101", "paul school"],
-        "Budget": ["budget"],
-        "Zoning": ["zoning", "zba"],
-        "Conservation": ["conservation"],
-        "Assessors": ["assessing", "assessor"],
-        "Heritage": ["heritage", "historical"]
+        "Selectmen": [
+          "selectmen",
+          "select board",
+          "bos"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "School": [
+          "school",
+          "sau 101",
+          "paul school"
+        ],
+        "Budget": [
+          "budget"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba"
+        ],
+        "Conservation": [
+          "conservation"
+        ]
       },
       "boardOrder": [
         "Selectmen",
@@ -88,8 +103,6 @@
         "Budget",
         "Zoning",
         "Conservation",
-        "Assessors",
-        "Heritage",
         "Community"
       ],
       "bulletinSources": [
@@ -99,39 +112,12 @@
             {
               "id": "wakefield-transfer-station",
               "title": "Wakefield Transfer Station Winter Hours",
-              "summary": "Open Wednesday, Friday, Saturday, and Sunday 8:00 AM – 3:00 PM. Facility stickers are required and available at the Town Hall Clerk's Office.",
+              "summary": "Open Wednesday, Friday, Saturday, and Sunday 8:00 AM – 3:00 PM. Facility stickers are required.",
               "category": "Town Notice",
               "dateLabel": "Wed, Fri–Sun • 8:00 AM – 3:00 PM",
               "location": "Wakefield Transfer Station",
               "linkURL": "https://www.wakefieldnh.gov",
               "isPinned": true
-            },
-            {
-              "id": "wakefield-food-pantry",
-              "title": "Wakefield Food Pantry Weekly Distribution",
-              "summary": "Open to Wakefield and Brookfield residents in need. Non-perishable donations and volunteers are welcome every week.",
-              "category": "Community",
-              "dateLabel": "Every Wednesday • 10:00 AM – 12:00 PM",
-              "location": "1500 Wakefield Rd, Sanbornville",
-              "linkURL": "https://www.wakefieldnh.gov"
-            },
-            {
-              "id": "wakefield-gafney-library",
-              "title": "Gafney Library Winter Community Programs",
-              "summary": "Weekly story hours, book groups, and free digital museum passes for Wakefield library cardholders.",
-              "category": "Library",
-              "dateLabel": "Ongoing • Check Schedule",
-              "location": "Gafney Library, Sanbornville",
-              "linkURL": "https://www.gafneylibrary.org"
-            },
-            {
-              "id": "wakefield-submit-slide",
-              "title": "Submit Your Nonprofit Notice to Clearview TV",
-              "summary": "Local civic groups, schools, and nonprofits can submit community announcements to appear on Channel 1301 and PEGAccess.",
-              "category": "Station Notice",
-              "dateLabel": "Free for Local Nonprofits",
-              "location": "Clearview Community TV",
-              "linkURL": "https://clearviewcommunitytv.com"
             }
           ]
         }
@@ -170,7 +156,7 @@
           "subtitle": "City Council, Planning Board & School Committee",
           "type": "sampleDemo",
           "url": "https://townhallstreams.com/towns/sanfordme",
-          "webURL": "https://www.sanfordmaine.org/government/city_council/agendas___minutes/index.php"
+          "webURL": "https://www.sanfordmaine.org"
         }
       ],
       "weather": {
@@ -180,18 +166,25 @@
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
-        "City Council": ["city council", "council"],
-        "School": ["school", "school committee", "shs", "mcs"],
-        "Planning": ["planning"],
-        "Budget": ["budget", "finance"],
-        "Zoning": ["zoning", "appeals"]
+        "City Council": [
+          "city council",
+          "council"
+        ],
+        "School": [
+          "school"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Budget": [
+          "budget"
+        ]
       },
       "boardOrder": [
         "City Council",
         "School",
         "Planning",
         "Budget",
-        "Zoning",
         "Community"
       ],
       "bulletinSources": [
@@ -201,21 +194,12 @@
             {
               "id": "sanford-winter-parking",
               "title": "Sanford Winter Parking Ban Reminder",
-              "summary": "Overnight street parking bans are enforced during winter storm operations so Public Works crews can clear roads safely.",
+              "summary": "Overnight street parking bans are enforced during winter storm operations.",
               "category": "Public Safety",
               "dateLabel": "Nov 15 – Apr 15",
               "location": "City of Sanford, ME",
               "linkURL": "https://www.sanfordmaine.org",
               "isPinned": true
-            },
-            {
-              "id": "sanford-goodall-library",
-              "title": "Goodall Memorial Library Community Events",
-              "summary": "Free public workshops, youth programs, and digital media access for Sanford and Springvale residents.",
-              "category": "Library",
-              "dateLabel": "Weekly Schedule",
-              "location": "952 Main St, Sanford, ME",
-              "linkURL": "https://www.sanfordmaine.org"
             }
           ]
         }
@@ -253,20 +237,20 @@
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
-        "City Council": ["city council", "council"],
-        "School": ["school", "sau 30", "laconia school"],
-        "Planning": ["planning"],
-        "Budget": ["budget", "finance"],
-        "Zoning": ["zoning", "zba"],
-        "Conservation": ["conservation"]
+        "City Council": [
+          "council"
+        ],
+        "School": [
+          "school"
+        ],
+        "Planning": [
+          "planning"
+        ]
       },
       "boardOrder": [
         "City Council",
         "School",
         "Planning",
-        "Budget",
-        "Zoning",
-        "Conservation",
         "Community"
       ],
       "bulletinSources": [
@@ -276,7 +260,7 @@
             {
               "id": "laconia-lrpa-notices",
               "title": "Lakes Region Community Announcements",
-              "summary": "Nonprofits and municipal departments across the Lakes Region can submit notices for LRPA TV and PEGAccess.",
+              "summary": "Nonprofits and municipal departments can submit notices for LRPA TV and PEGAccess.",
               "category": "Station Notice",
               "dateLabel": "Ongoing",
               "location": "Laconia, NH",
@@ -287,6 +271,64 @@
         }
       ],
       "bulletinSubmissionURL": "https://www.lrpa.org"
+    },
+    {
+      "id": "new-town-nh-communitytv",
+      "stationName": "Test Town",
+      "shortBrandName": "CommunityTV",
+      "municipality": "New Town",
+      "state": "NH",
+      "groupType": "municipal",
+      "tagline": "Local Government & Community Media",
+      "websiteURL": "www.test.com",
+      "contactEmail": "test@gmail.com",
+      "branding": {
+        "symbolName": "tv.fill",
+        "primaryHex": "#e92b2b",
+        "secondaryHex": "#1E5BB8",
+        "ambientTopHex": "#000000",
+        "ambientMidHex": "#0B0D14",
+        "ambientBottomHex": "#0B0D14"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "castus"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "New Town, NH",
+        "latitude": 34.2356,
+        "longitude": -77.946,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Select Board": [
+          "select board",
+          "selectmen"
+        ],
+        "School Board": [
+          "school"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Budget": [
+          "budget"
+        ]
+      },
+      "boardOrder": [
+        "Select Board",
+        "School Board",
+        "Planning",
+        "Budget",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "inline",
+          "inlineItems": []
+        }
+      ]
     }
   ]
 }
