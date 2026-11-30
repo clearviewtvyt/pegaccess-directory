@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:46:31Z",
+  "updatedAt": "2026-11-30T03:51:50Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -242,7 +242,11 @@
       ],
       "vodProvider": {
         "type": "castus",
-        "archiveWebURL": "https://www.lrpa.org"
+        "archiveWebURL": "https://cloud.castus.tv/vod/lrpatv?page=HOME        ",
+        "tenantSlug": "lrpatv",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/lrpatv/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/lrpatv/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs"
       },
       "calendarSources": [],
       "weather": {
