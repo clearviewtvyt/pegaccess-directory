@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:23:24.686Z",
+  "updatedAt": "2026-11-30T03:23:24Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -280,7 +280,7 @@
       "state": "NH",
       "groupType": "municipal",
       "tagline": "Local Government & Community Media",
-      "websiteURL": "www.test.com",
+      "websiteURL": "https://www.test.com",
       "contactEmail": "test@gmail.com",
       "branding": {
         "symbolName": "tv.fill",
