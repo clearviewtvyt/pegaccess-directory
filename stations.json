@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:51:50Z",
+  "updatedAt": "2026-11-30T04:26:04Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -309,9 +309,30 @@
         "ambientMidHex": "#0B0D14",
         "ambientBottomHex": "#0B0D14"
       },
-      "liveChannels": [],
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "CommunityTV Live",
+          "shortLabel": "LIVE",
+          "subtitle": "New Town Live 24/7",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/rochesternh/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
       "vodProvider": {
-        "type": "castus"
+        "type": "castus",
+        "tenantSlug": "gorhamme",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/gorhamme/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/gorhamme/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/gorhamme?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
       },
       "calendarSources": [],
       "weather": {
