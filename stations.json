@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T04:50:20Z",
+  "updatedAt": "2026-11-30T15:04:35Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -242,7 +242,7 @@
       ],
       "vodProvider": {
         "type": "castus",
-        "archiveWebURL": "https://cloud.castus.tv/vod/lrpatv?page=HOME        ",
+        "archiveWebURL": "https://cloud.castus.tv/vod/lrpatv?page=HOME",
         "tenantSlug": "lrpatv",
         "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/lrpatv/home/recent",
         "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/lrpatv/home/featured",
@@ -292,10 +292,10 @@
       "bulletinSubmissionURL": "https://www.lrpa.org"
     },
     {
-      "id": "Portland-ME",
+      "id": "portland-me",
       "stationName": "Portland Maine",
       "shortBrandName": "CommunityTV",
-      "municipality": "New Town",
+      "municipality": "Portland",
       "state": "ME",
       "groupType": "municipal",
       "tagline": "Local Government & Community Media",
@@ -324,7 +324,7 @@
       ],
       "vodProvider": {
         "type": "civicClerk",
-        "tenantSlug": "portlandme",
+        "tenantSlug": "portland-me",
         "recentFeedURL": "https://portlandme.api.civicclerk.com/v1/Events?$top=35&$orderby=startDateTime%20desc",
         "archiveWebURL": "https://portlandme.portal.civicclerk.com/"
       },
@@ -342,6 +342,72 @@
         "displayName": "New Town, NH",
         "latitude": 34.2356,
         "longitude": -77.946,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Select Board": [
+          "select board",
+          "selectmen"
+        ],
+        "School Board": [
+          "school"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Budget": [
+          "budget"
+        ]
+      },
+      "boardOrder": [
+        "Select Board",
+        "School Board",
+        "Planning",
+        "Budget",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "inline",
+          "inlineItems": []
+        }
+      ]
+    },
+    {
+      "id": "new-town-nh-5",
+      "stationName": "Concord",
+      "shortBrandName": "Public Media",
+      "municipality": "Concord",
+      "state": "NH",
+      "zipCode": "03303",
+      "groupType": "municipal",
+      "tagline": "Local Government & Community Media",
+      "branding": {
+        "symbolName": "tv.fill",
+        "primaryHex": "#2B7DE9",
+        "secondaryHex": "#1E5BB8",
+        "ambientTopHex": "#122A4C",
+        "ambientMidHex": "#0B0D14",
+        "ambientBottomHex": "#0B0D14"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "ConcordTV | Your Community Channels and ",
+          "shortLabel": "LIVE",
+          "subtitle": "yourconcordtv.org live",
+          "hlsURL": "https://livestream.telvue.com/concordtvnh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "none",
+        "archiveWebURL": "https://www.yourconcordtv.org/"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Concord, NH • 03303",
+        "latitude": 43.2817,
+        "longitude": -71.6595,
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
