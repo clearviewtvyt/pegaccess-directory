@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-30T01:00:00Z",
+  "stations": [
+    {
+      "id": "wakefield-nh-clearview",
+      "stationName": "Clearview Community TV",
+      "shortBrandName": "ClearViewTV",
+      "municipality": "Wakefield",
+      "state": "NH",
+      "zipCode": "03872",
+      "groupType": "municipal",
+      "tagline": "Wakefield NH Community Media",
+      "websiteURL": "https://www.wakefieldnh.gov",
+      "contactEmail": "clearviewtvyt@gmail.com",
+      "branding": {
+        "bundledLogoName": "ClearviewLogo",
+        "symbolName": "camera.aperture",
+        "primaryHex": "#5C6EF5",
+        "secondaryHex": "#7A57E0",
+        "ambientTopHex": "#291F52",
+        "ambientMidHex": "#121426",
+        "ambientBottomHex": "#0A0D17"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1301",
+          "name": "Channel 1301",
+          "shortLabel": "CH 1301",
+          "subtitle": "Wakefield's community channel, live 24/7",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/clearviewtv/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "clearviewtv",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/696018444255e1e88a1c763a/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/696018444255e1e88a1c763a/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/clearviewtv?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [
+        {
+          "id": "wakefield-town",
+          "label": "Wakefield Town Calendar",
+          "subtitle": "Municipal boards & committees",
+          "type": "wakefieldHTML",
+          "url": "https://www.wakefieldnh.gov/calendar/upcoming",
+          "webURL": "https://www.wakefieldnh.gov/calendar"
+        },
+        {
+          "id": "sau101-school",
+          "label": "SAU 101 School Board & Budget",
+          "subtitle": "Wakefield School District",
+          "type": "ical",
+          "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/31110/cms/events/generate_ical?filter_ids&section_ids",
+          "webURL": "https://www.sau101.org/events"
+        }
+      ],
+      "weather": {
+        "displayName": "Wakefield, NH • 03872",
+        "latitude": 43.572,
+        "longitude": -71.0306,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Selectmen": ["selectmen", "select board", "bos"],
+        "Planning": ["planning"],
+        "School": ["school", "sau 101", "paul school"],
+        "Budget": ["budget"],
+        "Zoning": ["zoning", "zba"],
+        "Conservation": ["conservation"],
+        "Assessors": ["assessing", "assessor"],
+        "Heritage": ["heritage", "historical"]
+      },
+      "boardOrder": [
+        "Selectmen",
+        "Planning",
+        "School",
+        "Budget",
+        "Zoning",
+        "Conservation",
+        "Assessors",
+        "Heritage",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "inline",
+          "inlineItems": [
+            {
+              "id": "wakefield-transfer-station",
+              "title": "Wakefield Transfer Station Winter Hours",
+              "summary": "Open Wednesday, Friday, Saturday, and Sunday 8:00 AM – 3:00 PM. Facility stickers are required and available at the Town Hall Clerk's Office.",
+              "category": "Town Notice",
+              "dateLabel": "Wed, Fri–Sun • 8:00 AM – 3:00 PM",
+              "location": "Wakefield Transfer Station",
+              "linkURL": "https://www.wakefieldnh.gov",
+              "isPinned": true
+            },
+            {
+              "id": "wakefield-food-pantry",
+              "title": "Wakefield Food Pantry Weekly Distribution",
+              "summary": "Open to Wakefield and Brookfield residents in need. Non-perishable donations and volunteers are welcome every week.",
+              "category": "Community",
+              "dateLabel": "Every Wednesday • 10:00 AM – 12:00 PM",
+              "location": "1500 Wakefield Rd, Sanbornville",
+              "linkURL": "https://www.wakefieldnh.gov"
+            },
+            {
+              "id": "wakefield-gafney-library",
+              "title": "Gafney Library Winter Community Programs",
+              "summary": "Weekly story hours, book groups, and free digital museum passes for Wakefield library cardholders.",
+              "category": "Library",
+              "dateLabel": "Ongoing • Check Schedule",
+              "location": "Gafney Library, Sanbornville",
+              "linkURL": "https://www.gafneylibrary.org"
+            },
+            {
+              "id": "wakefield-submit-slide",
+              "title": "Submit Your Nonprofit Notice to Clearview TV",
+              "summary": "Local civic groups, schools, and nonprofits can submit community announcements to appear on Channel 1301 and PEGAccess.",
+              "category": "Station Notice",
+              "dateLabel": "Free for Local Nonprofits",
+              "location": "Clearview Community TV",
+              "linkURL": "https://clearviewcommunitytv.com"
+            }
+          ]
+        }
+      ],
+      "bulletinSubmissionURL": "https://clearviewcommunitytv.com"
+    },
+    {
+      "id": "sanford-me-wssrtv",
+      "stationName": "WSSR-TV Sanford",
+      "shortBrandName": "WSSRTV",
+      "municipality": "Sanford",
+      "state": "ME",
+      "zipCode": "04073",
+      "groupType": "municipal",
+      "tagline": "Sanford Springvale Regional Television",
+      "websiteURL": "https://www.sanford.org/page/wssr-tv/",
+      "branding": {
+        "bundledLogoName": "WSSRLogo",
+        "symbolName": "tv.fill",
+        "primaryHex": "#1E88E5",
+        "secondaryHex": "#00ACC1",
+        "ambientTopHex": "#0E2A47",
+        "ambientMidHex": "#0C1829",
+        "ambientBottomHex": "#070D17"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "sampleDemo",
+        "tenantSlug": "wssrtv",
+        "archiveWebURL": "https://www.youtube.com/@WSSRTV"
+      },
+      "calendarSources": [
+        {
+          "id": "sanford-city-demo",
+          "label": "Sanford City & School Meetings",
+          "subtitle": "City Council, Planning Board & School Committee",
+          "type": "sampleDemo",
+          "url": "https://townhallstreams.com/towns/sanfordme",
+          "webURL": "https://www.sanfordmaine.org/government/city_council/agendas___minutes/index.php"
+        }
+      ],
+      "weather": {
+        "displayName": "Sanford, ME • 04073",
+        "latitude": 43.4393,
+        "longitude": -70.7742,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": ["city council", "council"],
+        "School": ["school", "school committee", "shs", "mcs"],
+        "Planning": ["planning"],
+        "Budget": ["budget", "finance"],
+        "Zoning": ["zoning", "appeals"]
+      },
+      "boardOrder": [
+        "City Council",
+        "School",
+        "Planning",
+        "Budget",
+        "Zoning",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "inline",
+          "inlineItems": [
+            {
+              "id": "sanford-winter-parking",
+              "title": "Sanford Winter Parking Ban Reminder",
+              "summary": "Overnight street parking bans are enforced during winter storm operations so Public Works crews can clear roads safely.",
+              "category": "Public Safety",
+              "dateLabel": "Nov 15 – Apr 15",
+              "location": "City of Sanford, ME",
+              "linkURL": "https://www.sanfordmaine.org",
+              "isPinned": true
+            },
+            {
+              "id": "sanford-goodall-library",
+              "title": "Goodall Memorial Library Community Events",
+              "summary": "Free public workshops, youth programs, and digital media access for Sanford and Springvale residents.",
+              "category": "Library",
+              "dateLabel": "Weekly Schedule",
+              "location": "952 Main St, Sanford, ME",
+              "linkURL": "https://www.sanfordmaine.org"
+            }
+          ]
+        }
+      ],
+      "bulletinSubmissionURL": "https://www.sanfordmaine.org"
+    },
+    {
+      "id": "laconia-nh-lrpa",
+      "stationName": "Lakes Region Public Access",
+      "shortBrandName": "LRPA TV",
+      "municipality": "Laconia",
+      "state": "NH",
+      "zipCode": "03246",
+      "groupType": "regionalPEG",
+      "tagline": "Laconia & Lakes Region Community Media",
+      "websiteURL": "https://www.lrpa.org",
+      "branding": {
+        "symbolName": "water.waves",
+        "primaryHex": "#2E9E6B",
+        "secondaryHex": "#1B7A8C",
+        "ambientTopHex": "#10352A",
+        "ambientMidHex": "#0C1D1B",
+        "ambientBottomHex": "#070F10"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "none",
+        "archiveWebURL": "https://www.lrpa.org"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Laconia, NH • 03246",
+        "latitude": 43.5279,
+        "longitude": -71.4704,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": ["city council", "council"],
+        "School": ["school", "sau 30", "laconia school"],
+        "Planning": ["planning"],
+        "Budget": ["budget", "finance"],
+        "Zoning": ["zoning", "zba"],
+        "Conservation": ["conservation"]
+      },
+      "boardOrder": [
+        "City Council",
+        "School",
+        "Planning",
+        "Budget",
+        "Zoning",
+        "Conservation",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "inline",
+          "inlineItems": [
+            {
+              "id": "laconia-lrpa-notices",
+              "title": "Lakes Region Community Announcements",
+              "summary": "Nonprofits and municipal departments across the Lakes Region can submit notices for LRPA TV and PEGAccess.",
+              "category": "Station Notice",
+              "dateLabel": "Ongoing",
+              "location": "Laconia, NH",
+              "linkURL": "https://www.lrpa.org",
+              "isPinned": true
+            }
+          ]
+        }
+      ],
+      "bulletinSubmissionURL": "https://www.lrpa.org"
+    }
+  ]
+}
