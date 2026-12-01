@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T15:34:21Z",
+  "updatedAt": "2026-12-01T16:26:35Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -535,12 +535,26 @@
         "ambientMidHex": "#0B0D14",
         "ambientBottomHex": "#0B0D14"
       },
-      "liveChannels": [],
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "WCTV 1301",
+          "shortLabel": "CH 1301",
+          "subtitle": "YORK Live",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/clearviewtv/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
       "vodProvider": {
         "type": "castus",
-        "tenantSlug": "york-me",
+        "tenantSlug": "clearviewtv",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/696018444255e1e88a1c763a/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/696018444255e1e88a1c763a/home/featured",
         "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
-        "archiveWebURL": "https://cloud.castus.tv/vod/york-me?page=HOME",
+        "archiveWebURL": "https://cloud.castus.tv/vod/clearviewtv?page=HOME",
         "requestHeaders": {
           "Referer": "https://cloud.castus.tv/",
           "Origin": "https://cloud.castus.tv"
