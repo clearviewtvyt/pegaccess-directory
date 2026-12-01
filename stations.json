@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T19:06:50Z",
+  "updatedAt": "2026-12-01T15:34:21Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -440,7 +440,7 @@
       ]
     },
     {
-      "id": "new-town-nh-6",
+      "id": "milford",
       "stationName": "Milford",
       "shortBrandName": "CommunityTV",
       "municipality": "Milford",
@@ -480,13 +480,77 @@
         }
       ],
       "vodProvider": {
-        "type": "castus"
+        "type": "cablecast",
+        "tenantSlug": "milford"
       },
       "calendarSources": [],
       "weather": {
         "displayName": "Milford, NH • 03055",
-        "latitude": 42.8285,
-        "longitude": -71.6606,
+        "latitude": 42.8354,
+        "longitude": -71.649,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Select Board": [
+          "select board",
+          "selectmen"
+        ],
+        "School Board": [
+          "school"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Budget": [
+          "budget"
+        ]
+      },
+      "boardOrder": [
+        "Select Board",
+        "School Board",
+        "Planning",
+        "Budget",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "inline",
+          "inlineItems": []
+        }
+      ]
+    },
+    {
+      "id": "york-me",
+      "stationName": "Test Station",
+      "shortBrandName": "CommunityTV",
+      "municipality": "YORK",
+      "state": "ME",
+      "groupType": "municipal",
+      "tagline": "Local Government & Community Media",
+      "branding": {
+        "symbolName": "tv.fill",
+        "primaryHex": "#f54747",
+        "secondaryHex": "#1E5BB8",
+        "ambientTopHex": "#122A4C",
+        "ambientMidHex": "#0B0D14",
+        "ambientBottomHex": "#0B0D14"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "york-me",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/york-me?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "New Town, NH",
+        "latitude": 43.2081,
+        "longitude": -71.5376,
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
