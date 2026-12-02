@@ -1,0 +1,52 @@
+name: Daily archive refresh and feed check
+
+# Every day: re-collect the full video lists that live in vods/ (TelVue towns get new meetings this way, since
+# TelVue has no public feed), commit them if they changed, then check every town's live and on-demand feeds.
+# A failed run emails the repo owner (GitHub's normal Actions notifications). Runs on Linux (1x minutes).
+on:
+  schedule:
+    - cron: '23 8 * * *'      # 08:23 UTC = 3:23 am Eastern (4:23 in summer)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Refresh full video archives
+        id: refresh
+        continue-on-error: true      # a town that failed or was held back is reported, the others still get saved
+        run: node scripts/refresh-archives.mjs
+
+      - name: Commit updated archives
+        run: |
+          if [ -n "$(git status --porcelain vods)" ]; then
+            git config user.name "pegaccess-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add vods
+            git commit -m "Daily archive refresh"
+            git push
+          else
+            echo "No archive changes."
+          fi
+
+      - name: Check every feed
+        run: node scripts/check-feeds.mjs
+
+      - name: Report a refresh problem
+        if: steps.refresh.outcome == 'failure'
+        run: |
+          echo "::error::Some archives could not be refreshed or were held back (see the Archive refresh table in the summary)."
+          exit 1

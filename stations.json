@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T16:26:35Z",
+  "updatedAt": "2026-12-01T21:22:38Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -374,40 +374,56 @@
       ]
     },
     {
-      "id": "new-town-nh-5",
-      "stationName": "Concord",
-      "shortBrandName": "Public Media",
+      "id": "concord-nh-concordtv",
+      "stationName": "ConcordTV",
+      "shortBrandName": "ConcordTV",
       "municipality": "Concord",
       "state": "NH",
-      "zipCode": "03303",
+      "zipCode": "03301",
       "groupType": "municipal",
-      "tagline": "Local Government & Community Media",
+      "tagline": "Concord's Community Media",
+      "websiteURL": "https://www.yourconcordtv.org/",
       "branding": {
         "symbolName": "tv.fill",
-        "primaryHex": "#2B7DE9",
-        "secondaryHex": "#1E5BB8",
-        "ambientTopHex": "#122A4C",
-        "ambientMidHex": "#0B0D14",
+        "primaryHex": "#1592D5",
+        "secondaryHex": "#1D46AF",
+        "ambientTopHex": "#143343",
+        "ambientMidHex": "#111C22",
         "ambientBottomHex": "#0B0D14"
       },
       "liveChannels": [
         {
           "id": "ch-1",
-          "name": "ConcordTV | Your Community Channels and ",
+          "name": "Education Channel",
           "shortLabel": "LIVE",
-          "subtitle": "yourconcordtv.org live",
+          "subtitle": "Concord Live",
+          "hlsURL": "https://livestream.telvue.com/concordtvnh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+        },
+        {
+          "id": "ch-2",
+          "name": "Government Channel",
+          "shortLabel": "LIVE",
+          "subtitle": "Concord Live",
           "hlsURL": "https://livestream.telvue.com/concordtvnh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+        },
+        {
+          "id": "ch-3",
+          "name": "Public Access Channel",
+          "shortLabel": "LIVE",
+          "subtitle": "Concord Live",
+          "hlsURL": "https://livestream.telvue.com/concordtvnh3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
         }
       ],
       "vodProvider": {
-        "type": "none",
-        "archiveWebURL": "https://www.yourconcordtv.org/"
+        "type": "telvue",
+        "tenantSlug": "Xr8MIp6iGKk9kd2-nGV5XvtU7qurHzBe",
+        "archiveWebURL": "https://videoplayer.telvue.com/player/Xr8MIp6iGKk9kd2-nGV5XvtU7qurHzBe/home"
       },
       "calendarSources": [],
       "weather": {
-        "displayName": "Concord, NH • 03303",
-        "latitude": 43.2817,
-        "longitude": -71.6595,
+        "displayName": "Concord, NH",
+        "latitude": 43.2081,
+        "longitude": -71.5376,
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
@@ -440,54 +456,284 @@
       ]
     },
     {
-      "id": "milford",
-      "stationName": "Milford",
-      "shortBrandName": "CommunityTV",
-      "municipality": "Milford",
+      "id": "dover-nh-dovertv",
+      "stationName": "DoverTV",
+      "shortBrandName": "DoverTV",
+      "municipality": "Dover",
       "state": "NH",
-      "zipCode": "03055",
+      "zipCode": "03820",
       "groupType": "municipal",
-      "tagline": "Local Government & Community Media",
+      "tagline": "Dover Government & Community TV",
+      "websiteURL": "https://www.dover.nh.gov/services/online-services/video-on-demand/",
       "branding": {
         "symbolName": "tv.fill",
-        "primaryHex": "#2B7DE9",
-        "secondaryHex": "#1E5BB8",
-        "ambientTopHex": "#122A4C",
+        "primaryHex": "#47A744",
+        "secondaryHex": "#418B5A",
+        "ambientTopHex": "#1A3E19",
+        "ambientMidHex": "#151F14",
+        "ambientBottomHex": "#0B0D14"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "DoverTV Government",
+          "shortLabel": "LIVE",
+          "subtitle": "Dover Live",
+          "hlsURL": "https://livestream.telvue.com/dovernh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "telvue",
+        "tenantSlug": "qApKJJVzUoBgvQ1NP9H9TJF8dI9OzVxt",
+        "archiveWebURL": "https://videoplayer.telvue.com/player/qApKJJVzUoBgvQ1NP9H9TJF8dI9OzVxt/home"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Dover, NH",
+        "latitude": 43.1979,
+        "longitude": -70.8737,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Select Board": [
+          "select board",
+          "selectmen"
+        ],
+        "School Board": [
+          "school"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Budget": [
+          "budget"
+        ]
+      },
+      "boardOrder": [
+        "Select Board",
+        "School Board",
+        "Planning",
+        "Budget",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "inline",
+          "inlineItems": []
+        }
+      ]
+    },
+    {
+      "id": "rochester-nh-govtv",
+      "stationName": "Rochester GovTV",
+      "shortBrandName": "GovTV",
+      "municipality": "Rochester",
+      "state": "NH",
+      "zipCode": "03867",
+      "groupType": "municipal",
+      "tagline": "Rochester Government Channel",
+      "websiteURL": "https://rochesternh.gov/govtv",
+      "branding": {
+        "symbolName": "tv.fill",
+        "primaryHex": "#2E7D4F",
+        "secondaryHex": "#1F5636",
+        "ambientTopHex": "#0F2A1B",
         "ambientMidHex": "#0B0D14",
         "ambientBottomHex": "#0B0D14"
       },
       "liveChannels": [
         {
           "id": "ch-1",
-          "name": "Town of Milford, NH -",
+          "name": "Rochester Government Channel",
           "shortLabel": "LIVE",
-          "subtitle": "milford.nh.gov live",
-          "hlsURL": "https://reflect-milford-nh.cablecast.tv/live-4/live/stream-2/live.m3u8?clientId=1796065569302-MSIxn&sessionId=1796065569303-Df1qP&appId=web"
+          "subtitle": "Rochester Live",
+          "hlsURL": "https://livestream.telvue.com/ctyrochesternh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "telvue",
+        "tenantSlug": "dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu",
+        "archiveWebURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/home"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Rochester, NH",
+        "latitude": 43.3045,
+        "longitude": -70.9756,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Select Board": [
+          "select board",
+          "selectmen"
+        ],
+        "School Board": [
+          "school"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Budget": [
+          "budget"
+        ]
+      },
+      "boardOrder": [
+        "Select Board",
+        "School Board",
+        "Planning",
+        "Budget",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "inline",
+          "inlineItems": []
+        }
+      ]
+    },
+    {
+      "id": "goffstown-nh-gtv",
+      "stationName": "Goffstown Television",
+      "shortBrandName": "GTV",
+      "municipality": "Goffstown",
+      "state": "NH",
+      "zipCode": "03045",
+      "groupType": "municipal",
+      "tagline": "Goffstown Community Television",
+      "websiteURL": "https://goffstownnh.gov/297/Goffstown-Television",
+      "branding": {
+        "symbolName": "tv.fill",
+        "primaryHex": "#1585D5",
+        "secondaryHex": "#1D3CAF",
+        "ambientTopHex": "#142F43",
+        "ambientMidHex": "#111B22",
+        "ambientBottomHex": "#0B0D14"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "youtube",
+        "channelID": "UCwmoa7ssnW9p1hdQEiCt3bQ",
+        "recentFeedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwmoa7ssnW9p1hdQEiCt3bQ",
+        "archiveWebURL": "https://www.youtube.com/channel/UCwmoa7ssnW9p1hdQEiCt3bQ"
+      },
+      "calendarSources": [
+        {
+          "id": "cal-35",
+          "label": "Town Meetings",
+          "subtitle": "Meetings & events",
+          "type": "ical",
+          "url": "https://goffstownnh.gov/common/modules/iCalendar/iCalendar.aspx?catID=35&feed=calendar"
+        },
+        {
+          "id": "cal-14",
+          "label": "Goffstown Calendar",
+          "subtitle": "Meetings & events",
+          "type": "ical",
+          "url": "https://goffstownnh.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar"
+        }
+      ],
+      "weather": {
+        "displayName": "Goffstown, NH",
+        "latitude": 43.0201,
+        "longitude": -71.6003,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Select Board": [
+          "select board",
+          "selectmen"
+        ],
+        "School Board": [
+          "school"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Budget": [
+          "budget"
+        ]
+      },
+      "boardOrder": [
+        "Select Board",
+        "School Board",
+        "Planning",
+        "Budget",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "inline",
+          "inlineItems": []
+        }
+      ]
+    },
+    {
+      "id": "chester-nh-pact",
+      "stationName": "Chester PACT",
+      "shortBrandName": "PACT",
+      "municipality": "Chester",
+      "state": "NH",
+      "zipCode": "03036",
+      "groupType": "municipal",
+      "tagline": "Chester Public Access Cable TV",
+      "websiteURL": "https://www.chesternh.org/node/447",
+      "branding": {
+        "symbolName": "tv.fill",
+        "primaryHex": "#20BDE9",
+        "secondaryHex": "#0C64DF",
+        "ambientTopHex": "#143943",
+        "ambientMidHex": "#111E22",
+        "ambientBottomHex": "#0B0D14"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "Government Channel",
+          "shortLabel": "LIVE",
+          "subtitle": "Chester Live",
+          "hlsURL": "https://reflect-chesterctv-from-nh.cablecast.tv/live-3/live/live.m3u8"
         },
         {
           "id": "ch-2",
-          "name": "Town of Milford, NH -",
+          "name": "Education Channel",
           "shortLabel": "LIVE",
-          "subtitle": "milford.nh.gov live",
-          "hlsURL": "https://reflect-milford-nh.cablecast.tv/live-4/live/stream-2/audio.en.english.m3u8"
-        },
-        {
-          "id": "ch-3",
-          "name": "Town of Milford, NH -",
-          "shortLabel": "LIVE",
-          "subtitle": "milford.nh.gov live",
-          "hlsURL": "https://reflect-milford-nh.cablecast.tv/live-4/live/stream-2/subtitle.en.m3u8"
+          "subtitle": "Chester Live",
+          "hlsURL": "https://reflect-chesterctv-from-nh.cablecast.tv/live-5/live/live.m3u8"
         }
       ],
       "vodProvider": {
         "type": "cablecast",
-        "tenantSlug": "milford"
+        "tenantSlug": "reflect-chesterctv-from-nh",
+        "recentFeedURL": "https://reflect-chesterctv-from-nh.cablecast.tv/cablecastapi/v1/shows?page_size=40&sort=-eventDate&include=vod,thumbnail",
+        "archiveWebURL": "https://reflect-chesterctv-from-nh.cablecast.tv/CablecastPublicSite/"
       },
-      "calendarSources": [],
+      "calendarSources": [
+        {
+          "id": "cal-30",
+          "label": "Planning Board",
+          "subtitle": "Meetings & events",
+          "type": "ical",
+          "url": "https://www.chesternh.org/common/modules/iCalendar/iCalendar.aspx?catID=30&feed=calendar"
+        },
+        {
+          "id": "cal-22",
+          "label": "Selectboard",
+          "subtitle": "Meetings & events",
+          "type": "ical",
+          "url": "https://www.chesternh.org/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar"
+        },
+        {
+          "id": "cal-26",
+          "label": "Zoning Board of Adjustment",
+          "subtitle": "Meetings & events",
+          "type": "ical",
+          "url": "https://www.chesternh.org/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar"
+        }
+      ],
       "weather": {
-        "displayName": "Milford, NH • 03055",
-        "latitude": 42.8354,
-        "longitude": -71.649,
+        "displayName": "Chester, NH",
+        "latitude": 42.9568,
+        "longitude": -71.2573,
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
@@ -520,51 +766,64 @@
       ]
     },
     {
-      "id": "york-me",
-      "stationName": "Test Station",
-      "shortBrandName": "CommunityTV",
-      "municipality": "YORK",
-      "state": "ME",
+      "id": "milford-nh-gtm",
+      "stationName": "Granite Town Media",
+      "shortBrandName": "GTM",
+      "municipality": "Milford",
+      "state": "NH",
+      "zipCode": "03055",
       "groupType": "municipal",
-      "tagline": "Local Government & Community Media",
+      "tagline": "Milford's Granite Town Media",
+      "websiteURL": "https://www.milford.nh.gov/meetingsandpodcasts",
       "branding": {
         "symbolName": "tv.fill",
-        "primaryHex": "#f54747",
-        "secondaryHex": "#1E5BB8",
-        "ambientTopHex": "#122A4C",
+        "primaryHex": "#1E7F8C",
+        "secondaryHex": "#155A63",
+        "ambientTopHex": "#0A2C30",
         "ambientMidHex": "#0B0D14",
         "ambientBottomHex": "#0B0D14"
       },
       "liveChannels": [
         {
           "id": "ch-1",
-          "name": "WCTV 1301",
-          "shortLabel": "CH 1301",
-          "subtitle": "YORK Live",
-          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/clearviewtv/live/ch1/video.m3u8",
-          "requestHeaders": {
-            "Referer": "https://cloud.castus.tv/",
-            "Origin": "https://cloud.castus.tv"
-          }
+          "name": "GTM Education Ch6",
+          "shortLabel": "LIVE",
+          "subtitle": "Milford Live",
+          "hlsURL": "https://reflect-milford-nh.cablecast.tv/live-3/live/stream-1/live.m3u8"
+        },
+        {
+          "id": "ch-2",
+          "name": "GTM Government Ch8",
+          "shortLabel": "LIVE",
+          "subtitle": "Milford Live",
+          "hlsURL": "https://reflect-milford-nh.cablecast.tv/live-4/live/stream-2/live.m3u8"
+        },
+        {
+          "id": "ch-3",
+          "name": "GTM Public Ch22",
+          "shortLabel": "LIVE",
+          "subtitle": "Milford Live",
+          "hlsURL": "https://reflect-milford-nh.cablecast.tv/live-5/live/stream-3/live.m3u8"
+        },
+        {
+          "id": "ch-4",
+          "name": "GTM HD Channel 1071",
+          "shortLabel": "LIVE",
+          "subtitle": "Milford Live",
+          "hlsURL": "https://reflect-milford-nh.cablecast.tv/live-6/live/stream-4/live.m3u8"
         }
       ],
       "vodProvider": {
-        "type": "castus",
-        "tenantSlug": "clearviewtv",
-        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/696018444255e1e88a1c763a/home/recent",
-        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/696018444255e1e88a1c763a/home/featured",
-        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
-        "archiveWebURL": "https://cloud.castus.tv/vod/clearviewtv?page=HOME",
-        "requestHeaders": {
-          "Referer": "https://cloud.castus.tv/",
-          "Origin": "https://cloud.castus.tv"
-        }
+        "type": "cablecast",
+        "tenantSlug": "gtm",
+        "recentFeedURL": "https://gtm.milford.nh.gov/cablecastapi/v1/shows?page_size=40&sort=-eventDate&include=vod,thumbnail",
+        "archiveWebURL": "https://gtm.milford.nh.gov/internetchannel/"
       },
       "calendarSources": [],
       "weather": {
-        "displayName": "New Town, NH",
-        "latitude": 43.2081,
-        "longitude": -71.5376,
+        "displayName": "Milford, NH",
+        "latitude": 42.8354,
+        "longitude": -71.649,
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
