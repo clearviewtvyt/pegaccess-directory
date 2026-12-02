@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T12:56:01Z",
+  "updatedAt": "2026-12-02T13:04:15Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -219,11 +219,12 @@
       "websiteURL": "https://www.lrpa.org",
       "branding": {
         "symbolName": "water.waves",
-        "primaryHex": "#2E9E6B",
-        "secondaryHex": "#1B7A8C",
-        "ambientTopHex": "#10352A",
-        "ambientMidHex": "#0C1D1B",
-        "ambientBottomHex": "#070F10"
+        "primaryHex": "#4343A8",
+        "secondaryHex": "#5C418B",
+        "ambientTopHex": "#19193E",
+        "ambientMidHex": "#14141F",
+        "ambientBottomHex": "#0B0D14",
+        "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/laconia-nh-lrpa.png"
       },
       "liveChannels": [
         {
@@ -855,59 +856,6 @@
           "inlineItems": []
         }
       ]
-    },
-    {
-      "id": "portsmouth-nh-portsmouthpublicmedia",
-      "stationName": "PortsmouthPublicMedia",
-      "shortBrandName": "PortsmouthPublicMe",
-      "municipality": "Portsmouth",
-      "state": "NH",
-      "zipCode": "03801",
-      "groupType": "municipal",
-      "tagline": "Portsmouth, NH Community Media",
-      "websiteURL": "https://www.portsmouthnh.gov/",
-      "branding": {
-        "symbolName": "building.columns.fill",
-        "primaryHex": "#885991",
-        "secondaryHex": "#885991",
-        "ambientTopHex": "#142A4B",
-        "ambientMidHex": "#0F1524",
-        "ambientBottomHex": "#0B0D14"
-      },
-      "liveChannels": [],
-      "vodProvider": {
-        "type": "none"
-      },
-      "calendarSources": [],
-      "weather": {
-        "displayName": "Portsmouth, NH • 03801",
-        "latitude": 43.0729,
-        "longitude": -70.8052,
-        "timeZone": "America/New_York"
-      },
-      "boardKeywords": {
-        "Selectmen": [
-          "selectmen",
-          "select board",
-          "bos"
-        ],
-        "City Council": [
-          "city council",
-          "council"
-        ],
-        "Planning": [
-          "planning"
-        ],
-        "School": [
-          "school",
-          "school board",
-          "school committee"
-        ],
-        "Budget": [
-          "budget",
-          "finance"
-        ]
-      }
     }
   ]
 }
