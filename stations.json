@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T21:22:38Z",
+  "updatedAt": "2026-12-02T03:26:59Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -136,7 +136,7 @@
       "websiteURL": "https://www.sanford.org/page/wssr-tv/",
       "branding": {
         "bundledLogoName": "WSSRLogo",
-        "symbolName": "tv.fill",
+        "symbolName": "house.fill",
         "primaryHex": "#1E88E5",
         "secondaryHex": "#00ACC1",
         "ambientTopHex": "#0E2A47",
@@ -302,7 +302,7 @@
       "websiteURL": "https://www.portlandmaine.gov/",
       "contactEmail": "test@gmail.com",
       "branding": {
-        "symbolName": "tv.fill",
+        "symbolName": "tree.fill",
         "primaryHex": "#e9e22b",
         "secondaryHex": "#1E5BB8",
         "ambientTopHex": "#000000",
@@ -384,7 +384,7 @@
       "tagline": "Concord's Community Media",
       "websiteURL": "https://www.yourconcordtv.org/",
       "branding": {
-        "symbolName": "tv.fill",
+        "symbolName": "building.columns.fill",
         "primaryHex": "#1592D5",
         "secondaryHex": "#1D46AF",
         "ambientTopHex": "#143343",
