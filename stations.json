@@ -107,6 +107,11 @@
       ],
       "bulletinSources": [
         {
+          "type": "webNewsHTML",
+          "url": "https://www.wakefieldnh.gov/node/1/news",
+          "defaultCategory": "Town News"
+        },
+        {
           "type": "inline",
           "inlineItems": [
             {
