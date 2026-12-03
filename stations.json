@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T13:04:15Z",
+  "updatedAt": "2026-12-03T03:18:06Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -66,7 +66,7 @@
         }
       ],
       "weather": {
-        "displayName": "Wakefield, NH • 03872",
+        "displayName": "Wakefield, NH \u2022 03872",
         "latitude": 43.572,
         "longitude": -71.0306,
         "timeZone": "America/New_York"
@@ -117,9 +117,9 @@
             {
               "id": "wakefield-transfer-station",
               "title": "Wakefield Transfer Station Winter Hours",
-              "summary": "Open Wednesday, Friday, Saturday, and Sunday 8:00 AM – 3:00 PM. Facility stickers are required.",
+              "summary": "Open Wednesday, Friday, Saturday, and Sunday 8:00 AM \u2013 3:00 PM. Facility stickers are required.",
               "category": "Town Notice",
-              "dateLabel": "Wed, Fri–Sun • 8:00 AM – 3:00 PM",
+              "dateLabel": "Wed, Fri\u2013Sun \u2022 8:00 AM \u2013 3:00 PM",
               "location": "Wakefield Transfer Station",
               "linkURL": "https://www.wakefieldnh.gov",
               "isPinned": true
@@ -166,7 +166,7 @@
         }
       ],
       "weather": {
-        "displayName": "Sanford, ME • 04073",
+        "displayName": "Sanford, ME \u2022 04073",
         "latitude": 43.4393,
         "longitude": -70.7742,
         "timeZone": "America/New_York"
@@ -195,6 +195,11 @@
       ],
       "bulletinSources": [
         {
+          "type": "webNewsHTML",
+          "url": "https://www.sanfordmaine.org/",
+          "defaultCategory": "City News"
+        },
+        {
           "type": "inline",
           "inlineItems": [
             {
@@ -202,7 +207,7 @@
               "title": "Sanford Winter Parking Ban Reminder",
               "summary": "Overnight street parking bans are enforced during winter storm operations.",
               "category": "Public Safety",
-              "dateLabel": "Nov 15 – Apr 15",
+              "dateLabel": "Nov 15 \u2013 Apr 15",
               "location": "City of Sanford, ME",
               "linkURL": "https://www.sanfordmaine.org",
               "isPinned": true
@@ -229,7 +234,8 @@
         "ambientTopHex": "#19193E",
         "ambientMidHex": "#14141F",
         "ambientBottomHex": "#0B0D14",
-        "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/laconia-nh-lrpa.png"
+        "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/laconia-nh-lrpa.png",
+        "logoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/laconia-nh-lrpa.png"
       },
       "liveChannels": [
         {
@@ -255,9 +261,26 @@
         "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/lrpatv/home/featured",
         "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs"
       },
-      "calendarSources": [],
+      "calendarSources": [
+        {
+          "id": "laconia-city-meetings",
+          "label": "Laconia City Calendar",
+          "subtitle": "City Council, boards & committees",
+          "type": "ical",
+          "url": "https://www.laconianh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=29",
+          "webURL": "https://www.laconianh.gov/calendar.aspx"
+        },
+        {
+          "id": "laconia-community-events",
+          "label": "Laconia Public Events",
+          "subtitle": "City of Laconia notices & events",
+          "type": "ical",
+          "url": "https://www.laconianh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=43",
+          "webURL": "https://www.laconianh.gov/calendar.aspx"
+        }
+      ],
       "weather": {
-        "displayName": "Laconia, NH • 03246",
+        "displayName": "Laconia, NH \u2022 03246",
         "latitude": 43.5279,
         "longitude": -71.4704,
         "timeZone": "America/New_York"
@@ -280,6 +303,11 @@
         "Community"
       ],
       "bulletinSources": [
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.laconianh.gov/CivicAlerts.aspx",
+          "defaultCategory": "Town News"
+        },
         {
           "type": "inline",
           "inlineItems": [
@@ -375,6 +403,11 @@
       ],
       "bulletinSources": [
         {
+          "type": "webNewsHTML",
+          "url": "https://www.portlandmaine.gov/in-the-news",
+          "defaultCategory": "City News"
+        },
+        {
           "type": "inline",
           "inlineItems": []
         }
@@ -426,7 +459,16 @@
         "tenantSlug": "Xr8MIp6iGKk9kd2-nGV5XvtU7qurHzBe",
         "archiveWebURL": "https://videoplayer.telvue.com/player/Xr8MIp6iGKk9kd2-nGV5XvtU7qurHzBe/home"
       },
-      "calendarSources": [],
+      "calendarSources": [
+        {
+          "id": "concord-main-calendar",
+          "label": "City of Concord Calendar",
+          "subtitle": "City Council, Planning & Zoning",
+          "type": "ical",
+          "url": "https://www.concordnh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14",
+          "webURL": "https://www.concordnh.gov/calendar.aspx"
+        }
+      ],
       "weather": {
         "displayName": "Concord, NH",
         "latitude": 43.2081,
@@ -456,6 +498,11 @@
         "Community"
       ],
       "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.concordnh.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "City News"
+        },
         {
           "type": "inline",
           "inlineItems": []
@@ -525,6 +572,11 @@
       ],
       "bulletinSources": [
         {
+          "type": "webNewsHTML",
+          "url": "https://www.dover.nh.gov/services/online-services/news-events/",
+          "defaultCategory": "City News"
+        },
+        {
           "type": "inline",
           "inlineItems": []
         }
@@ -562,7 +614,16 @@
         "tenantSlug": "dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu",
         "archiveWebURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/home"
       },
-      "calendarSources": [],
+      "calendarSources": [
+        {
+          "id": "rochester-city-calendar",
+          "label": "Rochester City Calendar",
+          "subtitle": "City Council & municipal committees",
+          "type": "wakefieldHTML",
+          "url": "https://www.rochesternh.gov/calendar/upcoming",
+          "webURL": "https://www.rochesternh.gov/calendar"
+        }
+      ],
       "weather": {
         "displayName": "Rochester, NH",
         "latitude": 43.3045,
@@ -592,6 +653,11 @@
         "Community"
       ],
       "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://news.rochesternh.gov/feed/",
+          "defaultCategory": "City News"
+        },
         {
           "type": "inline",
           "inlineItems": []
@@ -668,6 +734,11 @@
         "Community"
       ],
       "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://goffstownnh.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        },
         {
           "type": "inline",
           "inlineItems": []
@@ -767,6 +838,11 @@
       ],
       "bulletinSources": [
         {
+          "type": "rss",
+          "url": "https://www.chesternh.org/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        },
+        {
           "type": "inline",
           "inlineItems": []
         }
@@ -856,6 +932,11 @@
         "Community"
       ],
       "bulletinSources": [
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.milford.nh.gov/news",
+          "defaultCategory": "Town News"
+        },
         {
           "type": "inline",
           "inlineItems": []
