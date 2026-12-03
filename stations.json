@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T03:18:06Z",
+  "updatedAt": "2026-12-03T03:50:46Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -127,7 +127,17 @@
           ]
         }
       ],
-      "bulletinSubmissionURL": "https://clearviewcommunitytv.com"
+      "bulletinSubmissionURL": "https://clearviewcommunitytv.com",
+      "municipalWebsiteURL": "https://www.wakefieldnh.gov",
+      "boardAgendaPaths": {
+        "Selectmen": "/node/8/agenda/{year}",
+        "Planning": "/node/105/agenda/{year}",
+        "Zoning": "/node/100/agenda/{year}",
+        "Conservation": "/node/153/agenda/{year}",
+        "Budget": "/node/164/agenda/{year}",
+        "Assessors": "/node/185/agenda/{year}",
+        "Heritage": "/node/66/agenda/{year}"
+      }
     },
     {
       "id": "sanford-me-wssrtv",
@@ -215,7 +225,8 @@
           ]
         }
       ],
-      "bulletinSubmissionURL": "https://www.sanfordmaine.org"
+      "bulletinSubmissionURL": "https://www.sanfordmaine.org",
+      "municipalWebsiteURL": "https://www.sanfordmaine.org"
     },
     {
       "id": "laconia-nh-lrpa",
@@ -324,7 +335,9 @@
           ]
         }
       ],
-      "bulletinSubmissionURL": "https://www.lrpa.org"
+      "bulletinSubmissionURL": "https://www.lrpa.org",
+      "municipalWebsiteURL": "https://www.laconianh.gov",
+      "agendaCenterURL": "https://www.laconianh.gov/AgendaCenter"
     },
     {
       "id": "portland-me",
@@ -411,7 +424,8 @@
           "type": "inline",
           "inlineItems": []
         }
-      ]
+      ],
+      "municipalWebsiteURL": "https://www.portlandmaine.gov"
     },
     {
       "id": "concord-nh-concordtv",
@@ -507,7 +521,9 @@
           "type": "inline",
           "inlineItems": []
         }
-      ]
+      ],
+      "municipalWebsiteURL": "https://www.concordnh.gov",
+      "agendaCenterURL": "https://www.concordnh.gov/AgendaCenter"
     },
     {
       "id": "dover-nh-dovertv",
@@ -580,7 +596,8 @@
           "type": "inline",
           "inlineItems": []
         }
-      ]
+      ],
+      "municipalWebsiteURL": "https://www.dover.nh.gov"
     },
     {
       "id": "rochester-nh-govtv",
@@ -662,7 +679,8 @@
           "type": "inline",
           "inlineItems": []
         }
-      ]
+      ],
+      "municipalWebsiteURL": "https://www.rochesternh.gov"
     },
     {
       "id": "goffstown-nh-gtv",
@@ -743,7 +761,9 @@
           "type": "inline",
           "inlineItems": []
         }
-      ]
+      ],
+      "municipalWebsiteURL": "https://www.goffstownnh.gov",
+      "agendaCenterURL": "https://www.goffstownnh.gov/AgendaCenter"
     },
     {
       "id": "chester-nh-pact",
@@ -846,7 +866,9 @@
           "type": "inline",
           "inlineItems": []
         }
-      ]
+      ],
+      "municipalWebsiteURL": "https://www.chesternh.org",
+      "agendaCenterURL": "https://www.chesternh.org/AgendaCenter"
     },
     {
       "id": "milford-nh-gtm",
@@ -941,7 +963,8 @@
           "type": "inline",
           "inlineItems": []
         }
-      ]
+      ],
+      "municipalWebsiteURL": "https://www.milford.nh.gov"
     }
   ]
 }
