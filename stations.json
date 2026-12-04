@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T02:52:58Z",
+  "updatedAt": "2026-12-04T02:54:33Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -66,7 +66,7 @@
         }
       ],
       "weather": {
-        "displayName": "Wakefield, NH • 03872",
+        "displayName": "Wakefield, NH â¢ 03872",
         "latitude": 43.572,
         "longitude": -71.0306,
         "timeZone": "America/New_York"
@@ -117,9 +117,9 @@
             {
               "id": "wakefield-transfer-station",
               "title": "Wakefield Transfer Station Winter Hours",
-              "summary": "Open Wednesday, Friday, Saturday, and Sunday 8:00 AM – 3:00 PM. Facility stickers are required.",
+              "summary": "Open Wednesday, Friday, Saturday, and Sunday 8:00 AM â 3:00 PM. Facility stickers are required.",
               "category": "Town Notice",
-              "dateLabel": "Wed, Fri–Sun • 8:00 AM – 3:00 PM",
+              "dateLabel": "Wed, FriâSun â¢ 8:00 AM â 3:00 PM",
               "location": "Wakefield Transfer Station",
               "linkURL": "https://www.wakefieldnh.gov",
               "isPinned": true
@@ -176,7 +176,7 @@
         }
       ],
       "weather": {
-        "displayName": "Sanford, ME • 04073",
+        "displayName": "Sanford, ME â¢ 04073",
         "latitude": 43.4393,
         "longitude": -70.7742,
         "timeZone": "America/New_York"
@@ -217,7 +217,7 @@
               "title": "Sanford Winter Parking Ban Reminder",
               "summary": "Overnight street parking bans are enforced during winter storm operations.",
               "category": "Public Safety",
-              "dateLabel": "Nov 15 – Apr 15",
+              "dateLabel": "Nov 15 â Apr 15",
               "location": "City of Sanford, ME",
               "linkURL": "https://www.sanfordmaine.org",
               "isPinned": true
@@ -291,7 +291,7 @@
         }
       ],
       "weather": {
-        "displayName": "Laconia, NH • 03246",
+        "displayName": "Laconia, NH â¢ 03246",
         "latitude": 43.5279,
         "longitude": -71.4704,
         "timeZone": "America/New_York"
@@ -886,7 +886,8 @@
         "secondaryHex": "#155A63",
         "ambientTopHex": "#0A2C30",
         "ambientMidHex": "#0B0D14",
-        "ambientBottomHex": "#0B0D14"
+        "ambientBottomHex": "#0B0D14",
+        "logoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/milford-nh-gtm.png"
       },
       "liveChannels": [
         {
@@ -968,8 +969,8 @@
     },
     {
       "id": "gorham-me-gocat-gorham-community-acc",
-      "stationName": "GoCAT — Gorham Community Access TV",
-      "shortBrandName": "GoCAT — Gorham Community Access TV",
+      "stationName": "GoCAT â Gorham Community Access TV",
+      "shortBrandName": "GoCAT â Gorham Community Access TV",
       "municipality": "Gorham",
       "state": "ME",
       "zipCode": "04038",
