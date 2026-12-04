@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T02:54:33Z",
+  "updatedAt": "2026-12-04T02:57:36Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -239,14 +239,13 @@
       "tagline": "Laconia & Lakes Region Community Media",
       "websiteURL": "https://www.lrpa.org",
       "branding": {
+        "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/laconia-nh-lrpa.png",
         "symbolName": "water.waves",
         "primaryHex": "#4343A8",
         "secondaryHex": "#5C418B",
         "ambientTopHex": "#19193E",
         "ambientMidHex": "#14141F",
-        "ambientBottomHex": "#0B0D14",
-        "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/laconia-nh-lrpa.png",
-        "logoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/laconia-nh-lrpa.png"
+        "ambientBottomHex": "#0B0D14"
       },
       "liveChannels": [
         {
@@ -881,13 +880,13 @@
       "tagline": "Milford's Granite Town Media",
       "websiteURL": "https://www.milford.nh.gov/meetingsandpodcasts",
       "branding": {
+        "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/milford-nh-gtm.png",
         "symbolName": "tv.fill",
         "primaryHex": "#1E7F8C",
         "secondaryHex": "#155A63",
         "ambientTopHex": "#0A2C30",
         "ambientMidHex": "#0B0D14",
-        "ambientBottomHex": "#0B0D14",
-        "logoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/milford-nh-gtm.png"
+        "ambientBottomHex": "#0B0D14"
       },
       "liveChannels": [
         {
@@ -978,10 +977,8 @@
       "tagline": "Gorham, ME Community Media",
       "websiteURL": "https://gocat.org/About/",
       "municipalWebsiteURL": "https://www.gorham-me.org",
-      "agendaCenterURL": "",
-      "contactEmail": "",
       "branding": {
-        "logoURL": "https://gocat.org/About/wp-content/uploads/2024/04/gocat-live-logo-2.png",
+        "remoteLogoURL": "https://gocat.org/About/wp-content/uploads/2024/04/gocat-live-logo-2.png",
         "symbolName": "tv",
         "primaryHex": "#3B82F6",
         "secondaryHex": "#2563EB",
@@ -993,12 +990,16 @@
         {
           "id": "champds-gorhamme-5",
           "name": "GorhamME LIVE",
-          "hlsURL": "https://securestream9.champds.com/LIVE/GorhamMELIVE/GorhamMELIVE.m3u8"
+          "hlsURL": "https://securestream9.champds.com/LIVE/GorhamMELIVE/GorhamMELIVE.m3u8",
+          "shortLabel": "GorhamME LIVE",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "champds-gorhamme-6",
           "name": "GorhamME LIVE 2",
-          "hlsURL": "https://securestream9.champds.com/LIVE/GorhamMELIVE2/GorhamMELIVE2.m3u8"
+          "hlsURL": "https://securestream9.champds.com/LIVE/GorhamMELIVE2/GorhamMELIVE2.m3u8",
+          "shortLabel": "GorhamME LIVE 2",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -1080,9 +1081,8 @@
       "websiteURL": "https://manchesternh.portal.civicclerk.com/",
       "municipalWebsiteURL": "https://www.manchesternh.gov",
       "agendaCenterURL": "https://manchesternh.portal.civicclerk.com/",
-      "contactEmail": "",
       "branding": {
-        "logoURL": "https://www.manchesternh.gov/Portals/2/M_logo.png?ver=2020-06-17-084650-373",
+        "remoteLogoURL": "https://www.manchesternh.gov/Portals/2/M_logo.png?ver=2020-06-17-084650-373",
         "symbolName": "tv",
         "primaryHex": "#3B82F6",
         "secondaryHex": "#2563EB",
@@ -1098,7 +1098,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "MPTV History Channel 6; ",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-65bd31a654b51f237a89949d",
@@ -1107,7 +1109,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "MPTV Public Access Chann",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-65bd31bb54b51f237a8994b3",
@@ -1116,16 +1120,20 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "MPTV Education Channel 1",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-65bd31d154b51f237a8994c9",
-          "name": "MPTV HD Channel, Comcast 1072; Manchester, NH ",
+          "name": "MPTV HD Channel, Comcast 1072; Manchester, NH",
           "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/manchestertv/live/ch5/video.m3u8",
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "MPTV HD Channel, Comcast",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-65bd31e754b51f237a8994e2",
@@ -1134,7 +1142,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "MPTV Government Channel ",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
