@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T03:50:46Z",
+  "updatedAt": "2026-12-04T02:52:58Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -66,7 +66,7 @@
         }
       ],
       "weather": {
-        "displayName": "Wakefield, NH \u2022 03872",
+        "displayName": "Wakefield, NH • 03872",
         "latitude": 43.572,
         "longitude": -71.0306,
         "timeZone": "America/New_York"
@@ -117,9 +117,9 @@
             {
               "id": "wakefield-transfer-station",
               "title": "Wakefield Transfer Station Winter Hours",
-              "summary": "Open Wednesday, Friday, Saturday, and Sunday 8:00 AM \u2013 3:00 PM. Facility stickers are required.",
+              "summary": "Open Wednesday, Friday, Saturday, and Sunday 8:00 AM – 3:00 PM. Facility stickers are required.",
               "category": "Town Notice",
-              "dateLabel": "Wed, Fri\u2013Sun \u2022 8:00 AM \u2013 3:00 PM",
+              "dateLabel": "Wed, Fri–Sun • 8:00 AM – 3:00 PM",
               "location": "Wakefield Transfer Station",
               "linkURL": "https://www.wakefieldnh.gov",
               "isPinned": true
@@ -176,7 +176,7 @@
         }
       ],
       "weather": {
-        "displayName": "Sanford, ME \u2022 04073",
+        "displayName": "Sanford, ME • 04073",
         "latitude": 43.4393,
         "longitude": -70.7742,
         "timeZone": "America/New_York"
@@ -217,7 +217,7 @@
               "title": "Sanford Winter Parking Ban Reminder",
               "summary": "Overnight street parking bans are enforced during winter storm operations.",
               "category": "Public Safety",
-              "dateLabel": "Nov 15 \u2013 Apr 15",
+              "dateLabel": "Nov 15 – Apr 15",
               "location": "City of Sanford, ME",
               "linkURL": "https://www.sanfordmaine.org",
               "isPinned": true
@@ -291,7 +291,7 @@
         }
       ],
       "weather": {
-        "displayName": "Laconia, NH \u2022 03246",
+        "displayName": "Laconia, NH • 03246",
         "latitude": 43.5279,
         "longitude": -71.4704,
         "timeZone": "America/New_York"
@@ -965,6 +965,239 @@
         }
       ],
       "municipalWebsiteURL": "https://www.milford.nh.gov"
+    },
+    {
+      "id": "gorham-me-gocat-gorham-community-acc",
+      "stationName": "GoCAT — Gorham Community Access TV",
+      "shortBrandName": "GoCAT — Gorham Community Access TV",
+      "municipality": "Gorham",
+      "state": "ME",
+      "zipCode": "04038",
+      "groupType": "municipal",
+      "tagline": "Gorham, ME Community Media",
+      "websiteURL": "https://gocat.org/About/",
+      "municipalWebsiteURL": "https://www.gorham-me.org",
+      "agendaCenterURL": "",
+      "contactEmail": "",
+      "branding": {
+        "logoURL": "https://gocat.org/About/wp-content/uploads/2024/04/gocat-live-logo-2.png",
+        "symbolName": "tv",
+        "primaryHex": "#3B82F6",
+        "secondaryHex": "#2563EB",
+        "ambientTopHex": "#172E55",
+        "ambientMidHex": "#101D35",
+        "ambientBottomHex": "#090D16"
+      },
+      "liveChannels": [
+        {
+          "id": "champds-gorhamme-5",
+          "name": "GorhamME LIVE",
+          "hlsURL": "https://securestream9.champds.com/LIVE/GorhamMELIVE/GorhamMELIVE.m3u8"
+        },
+        {
+          "id": "champds-gorhamme-6",
+          "name": "GorhamME LIVE 2",
+          "hlsURL": "https://securestream9.champds.com/LIVE/GorhamMELIVE2/GorhamMELIVE2.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "champds",
+        "tenantSlug": "gorhamme",
+        "apiBaseURL": "https://playapi.champds.com/gorhamme",
+        "archiveWebURL": "https://play.champds.com/gorhamme/archive/1"
+      },
+      "calendarSources": [
+        {
+          "id": "vth-1",
+          "label": "Town Calendar",
+          "type": "wakefieldHTML",
+          "url": "https://www.gorhammaine.gov/calendar/upcoming",
+          "webURL": "https://www.gorham-me.org/calendar"
+        }
+      ],
+      "weather": {
+        "displayName": "Gorham, ME",
+        "latitude": 43.6795,
+        "longitude": -70.4442,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Selectmen": [
+          "selectmen",
+          "select board",
+          "bos"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba"
+        ],
+        "Budget": [
+          "budget"
+        ],
+        "School": [
+          "school"
+        ]
+      },
+      "boardOrder": [
+        "Selectmen",
+        "Planning",
+        "Zoning",
+        "Budget",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.gorhammaine.gov/rss.xml",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.gorhammaine.gov/node/1/news",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.gorhammaine.gov/news",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "manchester-nh-manchester-public-tv-m",
+      "stationName": "Manchester Public TV (MCTV)",
+      "shortBrandName": "Manchester Public TV (MCTV)",
+      "municipality": "Manchester",
+      "state": "NH",
+      "zipCode": "03101",
+      "groupType": "municipal",
+      "tagline": "Manchester, NH Community Media",
+      "websiteURL": "https://manchesternh.portal.civicclerk.com/",
+      "municipalWebsiteURL": "https://www.manchesternh.gov",
+      "agendaCenterURL": "https://manchesternh.portal.civicclerk.com/",
+      "contactEmail": "",
+      "branding": {
+        "logoURL": "https://www.manchesternh.gov/Portals/2/M_logo.png?ver=2020-06-17-084650-373",
+        "symbolName": "tv",
+        "primaryHex": "#3B82F6",
+        "secondaryHex": "#2563EB",
+        "ambientTopHex": "#172E55",
+        "ambientMidHex": "#101D35",
+        "ambientBottomHex": "#090D16"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-65bd314854b51f237a899444",
+          "name": "MPTV History Channel 6; Manchester, NH",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/manchestertv/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-65bd31a654b51f237a89949d",
+          "name": "MPTV Public Access Channel 8; Manchester, NH",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/manchestertv/live/ch2/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-65bd31bb54b51f237a8994b3",
+          "name": "MPTV Education Channel 16; Manchester, NH",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/manchestertv/live/ch3/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-65bd31d154b51f237a8994c9",
+          "name": "MPTV HD Channel, Comcast 1072; Manchester, NH ",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/manchestertv/live/ch5/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-65bd31e754b51f237a8994e2",
+          "name": "MPTV Government Channel 22; Manchester, NH",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/manchestertv/live/ch4/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "manchestertv",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/65bd2a45f66bc5a926e26ada/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/65bd2a45f66bc5a926e26ada/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/manchestertv?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-manchesternh",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://manchesternh.portal.civicclerk.com/",
+          "webURL": "https://manchesternh.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Manchester, NH",
+        "latitude": 42.9956,
+        "longitude": -71.4548,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Selectmen": [
+          "selectmen",
+          "select board",
+          "bos"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba"
+        ],
+        "Budget": [
+          "budget"
+        ],
+        "School": [
+          "school"
+        ]
+      },
+      "boardOrder": [
+        "Selectmen",
+        "Planning",
+        "Zoning",
+        "Budget",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.manchesternh.gov/",
+          "defaultCategory": "Town News"
+        }
+      ]
     }
   ]
 }
