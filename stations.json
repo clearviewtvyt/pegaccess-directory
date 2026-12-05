@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T02:57:36Z",
+  "updatedAt": "2026-12-05T23:16:19Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -240,6 +240,7 @@
       "websiteURL": "https://www.lrpa.org",
       "branding": {
         "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/laconia-nh-lrpa.png",
+        "logoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/laconia-nh-lrpa.png",
         "symbolName": "water.waves",
         "primaryHex": "#4343A8",
         "secondaryHex": "#5C418B",
@@ -265,11 +266,11 @@
       ],
       "vodProvider": {
         "type": "castus",
-        "archiveWebURL": "https://cloud.castus.tv/vod/lrpatv?page=HOME",
         "tenantSlug": "lrpatv",
         "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/lrpatv/home/recent",
         "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/lrpatv/home/featured",
-        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs"
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/lrpatv?page=HOME"
       },
       "calendarSources": [
         {
@@ -702,7 +703,6 @@
       "liveChannels": [],
       "vodProvider": {
         "type": "youtube",
-        "channelID": "UCwmoa7ssnW9p1hdQEiCt3bQ",
         "recentFeedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwmoa7ssnW9p1hdQEiCt3bQ",
         "archiveWebURL": "https://www.youtube.com/channel/UCwmoa7ssnW9p1hdQEiCt3bQ"
       },
@@ -881,6 +881,7 @@
       "websiteURL": "https://www.milford.nh.gov/meetingsandpodcasts",
       "branding": {
         "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/milford-nh-gtm.png",
+        "logoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/milford-nh-gtm.png",
         "symbolName": "tv.fill",
         "primaryHex": "#1E7F8C",
         "secondaryHex": "#155A63",
@@ -979,6 +980,7 @@
       "municipalWebsiteURL": "https://www.gorham-me.org",
       "branding": {
         "remoteLogoURL": "https://gocat.org/About/wp-content/uploads/2024/04/gocat-live-logo-2.png",
+        "logoURL": "https://gocat.org/About/wp-content/uploads/2024/04/gocat-live-logo-2.png",
         "symbolName": "tv",
         "primaryHex": "#3B82F6",
         "secondaryHex": "#2563EB",
@@ -1005,8 +1007,8 @@
       "vodProvider": {
         "type": "champds",
         "tenantSlug": "gorhamme",
-        "apiBaseURL": "https://playapi.champds.com/gorhamme",
-        "archiveWebURL": "https://play.champds.com/gorhamme/archive/1"
+        "archiveWebURL": "https://play.champds.com/gorhamme/archive/1",
+        "apiBaseURL": "https://playapi.champds.com/gorhamme"
       },
       "calendarSources": [
         {
@@ -1083,6 +1085,7 @@
       "agendaCenterURL": "https://manchesternh.portal.civicclerk.com/",
       "branding": {
         "remoteLogoURL": "https://www.manchesternh.gov/Portals/2/M_logo.png?ver=2020-06-17-084650-373",
+        "logoURL": "https://www.manchesternh.gov/Portals/2/M_logo.png?ver=2020-06-17-084650-373",
         "symbolName": "tv",
         "primaryHex": "#3B82F6",
         "secondaryHex": "#2563EB",
@@ -1099,7 +1102,7 @@
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
           },
-          "shortLabel": "MPTV History Channel 6; ",
+          "shortLabel": "MPTV History Channel 6;",
           "subtitle": "Live Broadcast"
         },
         {
@@ -1143,7 +1146,7 @@
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
           },
-          "shortLabel": "MPTV Government Channel ",
+          "shortLabel": "MPTV Government Channel",
           "subtitle": "Live Broadcast"
         }
       ],
@@ -1206,6 +1209,87 @@
         {
           "type": "webNewsHTML",
           "url": "https://www.manchesternh.gov/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "brattleboro-vt-bctv-brattleboro-comm",
+      "stationName": "BCTV — Brattleboro Community TV",
+      "shortBrandName": "BCTV — Brattleboro Community TV",
+      "municipality": "Brattleboro",
+      "state": "VT",
+      "zipCode": "05301",
+      "groupType": "municipal",
+      "tagline": "Brattleboro, VT Community Media",
+      "websiteURL": "https://www.brattleborotv.org",
+      "municipalWebsiteURL": "https://brattleboro.gov",
+      "branding": {
+        "remoteLogoURL": "https://www.brattleborotv.org/wp-content/uploads/2025/04/BCTVLogo2017_TextSide-300x102.png",
+        "logoURL": "https://www.brattleborotv.org/wp-content/uploads/2025/04/BCTVLogo2017_TextSide-300x102.png",
+        "symbolName": "tv",
+        "primaryHex": "#3B82F6",
+        "secondaryHex": "#2563EB",
+        "ambientTopHex": "#172E55",
+        "ambientMidHex": "#101D35",
+        "ambientBottomHex": "#090D16"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "Live Channel 1",
+          "hlsURL": "https://livestream.telvue.com/mediafactory3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
+        }
+      ],
+      "vodProvider": {
+        "type": "youtube",
+        "archiveWebURL": "https://www.youtube.com/channel/UCMUtqU7MJVqCwbWNfBdSrxQ",
+        "channelID": "UCMUtqU7MJVqCwbWNfBdSrxQ"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Brattleboro, VT",
+        "latitude": 42.8509,
+        "longitude": -72.5579,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Selectmen": [
+          "selectmen",
+          "select board",
+          "bos"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals"
+        ],
+        "Budget": [
+          "budget",
+          "finance"
+        ],
+        "School": [
+          "school",
+          "sau"
+        ]
+      },
+      "boardOrder": [
+        "Selectmen",
+        "Planning",
+        "Zoning",
+        "Budget",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://brattleboro.gov/rss.php",
           "defaultCategory": "Town News"
         }
       ]
