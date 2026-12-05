@@ -1,0 +1,75 @@
+name: Nightly Fleet Health Monitor
+
+on:
+  schedule:
+    - cron: '0 12 * * *' # 7:00 AM ET / 8:00 AM EDT daily
+  workflow_dispatch:
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check all station feeds in stations.json
+        run: |
+          node - <<'EOF'
+          const fs = require('fs');
+          const doc = JSON.parse(fs.readFileSync('stations.json', 'utf8'));
+          const targets = [];
+
+          for (const s of doc.stations || []) {
+            for (const ch of s.liveChannels || []) {
+              if (ch.hlsURL) targets.push({ town: s.stationName, kind: 'Live HLS', label: ch.name, url: ch.hlsURL, headers: ch.requestHeaders || {} });
+            }
+            const vodUrl = s.vodProvider?.recentFeedURL || s.vodProvider?.archiveFeedURL || s.vodProvider?.apiBaseURL;
+            if (vodUrl) targets.push({ town: s.stationName, kind: `VOD (${s.vodProvider.type})`, label: s.vodProvider.type, url: vodUrl, headers: s.vodProvider?.requestHeaders || {} });
+            for (const cal of s.calendarSources || []) {
+              if (cal.url && cal.type !== 'sampleDemo') targets.push({ town: s.stationName, kind: 'Calendar', label: cal.label, url: cal.url, headers: {} });
+            }
+            for (const bul of s.bulletinSources || []) {
+              if (bul.url && bul.type !== 'inline') targets.push({ town: s.stationName, kind: 'Bulletins', label: bul.type, url: bul.url, headers: {} });
+            }
+          }
+
+          (async () => {
+            const results = await Promise.all(targets.map(async (t) => {
+              const ctrl = new AbortController();
+              const timer = setTimeout(() => ctrl.abort(), 8000);
+              const start = Date.now();
+              try {
+                const res = await fetch(t.url, {
+                  signal: ctrl.signal,
+                  redirect: 'follow',
+                  headers: { 'user-agent': 'Mozilla/5.0 PEGAccess-HealthMonitor', ...t.headers }
+                });
+                return { ...t, ok: res.ok, status: res.status, ms: Date.now() - start };
+              } catch (err) {
+                return { ...t, ok: false, status: 0, ms: Date.now() - start, err: err.message };
+              } finally {
+                clearTimeout(timer);
+              }
+            }));
+
+            const passed = results.filter(r => r.ok).length;
+            const failed = results.filter(r => !r.ok);
+            const lines = [
+              `## PEGAccess Fleet Health Report (${passed}/${results.length} online)`,
+              '',
+              '| Status | Station | Feed | HTTP | Latency | URL |',
+              '|---|---|---|---|---|---|',
+              ...results.map(r => `| ${r.ok ? '✅' : '❌'} | ${r.town} | ${r.kind} | ${r.status || 'ERR'} | ${r.ms}ms | ${r.url} |`)
+            ];
+
+            if (process.env.GITHUB_STEP_SUMMARY) {
+              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
+            }
+            console.log(`Health check complete: ${passed}/${results.length} online (${failed.length} issues).`);
+            if (failed.length > 0) {
+              console.log('Failing endpoints:');
+              for (const f of failed) console.log(`  - [${f.town}] ${f.kind}: ${f.url} (${f.status || f.err})`);
+            }
+          })();
+          EOF
