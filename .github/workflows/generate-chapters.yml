@@ -1,0 +1,62 @@
+name: Auto-Generate Meeting Chapters (Whisper AI)
+
+on:
+  schedule:
+    # Run nightly at 07:30 UTC (3:30 AM EDT / 2:30 AM EST)
+    - cron: '30 7 * * *'
+  workflow_dispatch:
+    inputs:
+      station_id:
+        description: 'Optional station ID (leave blank for all stations, e.g. wakefield-nh-clearview)'
+        required: false
+        default: ''
+      max_videos:
+        description: 'Max new videos to transcribe per station'
+        required: false
+        default: '2'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pegaccess-generate-chapters
+  cancel-in-progress: false
+
+jobs:
+  generate-chapters:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout pegaccess-directory
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install FFmpeg & faster-whisper
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install --quiet faster-whisper
+
+      - name: Generate meeting chapters
+        run: |
+          python3 scripts/generate-chapters.py \
+            --station "${{ inputs.station_id }}" \
+            --max-videos "${{ inputs.max_videos || '2' }}" \
+            --model tiny.en
+
+      - name: Commit & push updated chapters
+        run: |
+          git config user.name "PEGAccess Chapter Bot"
+          git config user.email "actions@github.com"
+          if [ -d chapters ] && [ -n "$(git status --porcelain chapters)" ]; then
+            git add chapters/*.json
+            git commit -m "chore(chapters): auto-generate meeting chapters via Whisper AI"
+            git push
+          else
+            echo "No new chapters generated."
+          fi
