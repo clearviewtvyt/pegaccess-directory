@@ -264,13 +264,25 @@ def main() -> int:
                     print("     Skipped (could not extract audio stream).")
                     continue
 
-                raw_segments, _info = model.transcribe(
-                    str(wav_path),
-                    beam_size=1,
-                    vad_filter=True,
-                    vad_parameters={"min_silence_duration_ms": 600},
-                )
-                segments = [(float(seg.start), str(seg.text)) for seg in raw_segments]
+                try:
+                    import wave
+                    import numpy as np
+
+                    with wave.open(str(wav_path), "rb") as wf:
+                        pcm = wf.readframes(wf.getnframes())
+                    audio_f32 = np.frombuffer(pcm, dtype=np.int16).astype(np.float32) / 32768.0
+
+                    raw_segments, _info = model.transcribe(
+                        audio_f32,
+                        beam_size=1,
+                        vad_filter=True,
+                        vad_parameters={"min_silence_duration_ms": 600},
+                    )
+                    segments = [(float(seg.start), str(seg.text)) for seg in raw_segments]
+                except Exception as exc:
+                    print(f"     [warn] Transcription failed for {video['id']}: {exc}")
+                    continue
+
                 chapters = detect_chapters_from_segments(segments)
 
                 if len(chapters) >= 2:
