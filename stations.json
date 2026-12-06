@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T00:11:36Z",
+  "updatedAt": "2026-12-06T00:54:00Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -15,12 +15,14 @@
       "contactEmail": "clearviewtvyt@gmail.com",
       "branding": {
         "bundledLogoName": "ClearviewLogo",
+        "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/wakefield-nh-clearview.png",
+        "logoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/wakefield-nh-clearview.png",
         "symbolName": "camera.aperture",
-        "primaryHex": "#5C6EF5",
-        "secondaryHex": "#7A57E0",
-        "ambientTopHex": "#291F52",
-        "ambientMidHex": "#121426",
-        "ambientBottomHex": "#0A0D17"
+        "primaryHex": "#7356B2",
+        "secondaryHex": "#A28ECB",
+        "ambientTopHex": "#382D5B",
+        "ambientMidHex": "#2B293E",
+        "ambientBottomHex": "#141426"
       },
       "liveChannels": [
         {
@@ -1317,8 +1319,7 @@
       "liveChannels": [],
       "vodProvider": {
         "type": "youtube",
-        "archiveWebURL": "https://www.youtube.com/@keeneims",
-        "channelID": "UCwK-sqDwTb0rUTbMJ6BLXqA"
+        "archiveWebURL": "https://www.youtube.com/@keeneims"
       },
       "calendarSources": [
         {
