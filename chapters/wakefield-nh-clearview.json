@@ -1,0 +1,76 @@
+{
+  "stationId": "wakefield-nh-clearview",
+  "updatedAt": "2026-12-06T08:52:40Z",
+  "videos": {
+    "6b12115aea2bd10002fc37dc": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 1593
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2184
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 2818
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 2933
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 2986
+      }
+    ],
+    "6b12100d8f4dbe00024eda3a": [
+      {
+        "title": "Old Business",
+        "startSeconds": 638
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 2458
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 3486
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 3707
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 3855
+      }
+    ],
+    "6b04df4257aad0000253c044": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 318
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 383
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 495
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 2672
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 2680
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2736
+      }
+    ]
+  }
+}

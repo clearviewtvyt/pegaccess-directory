@@ -1,0 +1,92 @@
+{
+  "stationId": "laconia-nh-lrpa",
+  "updatedAt": "2026-12-06T09:10:16Z",
+  "videos": {
+    "6abc6437b8ef06000254114f": [
+      {
+        "title": "Call to Order",
+        "startSeconds": 546
+      },
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 550
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 766
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 849
+      },
+      {
+        "title": "Committee Reports",
+        "startSeconds": 1490
+      },
+      {
+        "title": "Administrator Report",
+        "startSeconds": 1656
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 1717
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1845
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1852
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 2129
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 2389
+      }
+    ],
+    "6ab549451028ae0002f77e0d": [
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 97
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 149
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 309
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 782
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1920
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 2716
+      }
+    ],
+    "6ab3ac8ae7ef41000275e86a": [
+      {
+        "title": "Call to Order",
+        "startSeconds": 117
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1763
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 2107
+      }
+    ]
+  }
+}

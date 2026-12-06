@@ -1,0 +1,36 @@
+{
+  "stationId": "manchester-nh-manchester-public-tv-m",
+  "updatedAt": "2026-12-06T09:31:35Z",
+  "videos": {
+    "6b1200381f327b0002b0b3a6": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 768
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 952
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1328
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2215
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 2248
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 2496
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 2617
+      }
+    ]
+  }
+}
