@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T23:16:19Z",
+  "updatedAt": "2026-12-06T00:11:36Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -1245,8 +1245,7 @@
       ],
       "vodProvider": {
         "type": "youtube",
-        "archiveWebURL": "https://www.youtube.com/channel/UCMUtqU7MJVqCwbWNfBdSrxQ",
-        "channelID": "UCMUtqU7MJVqCwbWNfBdSrxQ"
+        "archiveWebURL": "https://www.youtube.com/channel/UCMUtqU7MJVqCwbWNfBdSrxQ"
       },
       "calendarSources": [],
       "weather": {
@@ -1290,6 +1289,99 @@
         {
           "type": "rss",
           "url": "https://brattleboro.gov/rss.php",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "keene-nh-cheshire-tv",
+      "stationName": "Cheshire TV",
+      "shortBrandName": "Cheshire TV",
+      "municipality": "Keene",
+      "state": "NH",
+      "zipCode": "03431",
+      "groupType": "municipal",
+      "tagline": "Keene, NH Community Media",
+      "websiteURL": "https://keenenh.portal.civicclerk.com/",
+      "municipalWebsiteURL": "https://keenenh.gov",
+      "branding": {
+        "remoteLogoURL": "https://keenenh.gov/wp-content/uploads/2024/08/keene-logo.png",
+        "logoURL": "https://keenenh.gov/wp-content/uploads/2024/08/keene-logo.png",
+        "symbolName": "tv",
+        "primaryHex": "#28504E",
+        "secondaryHex": "#6BA543",
+        "ambientTopHex": "#172A2F",
+        "ambientMidHex": "#1F2E20",
+        "ambientBottomHex": "#0C141C"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "youtube",
+        "archiveWebURL": "https://www.youtube.com/@keeneims",
+        "channelID": "UCwK-sqDwTb0rUTbMJ6BLXqA"
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://keenenh.gov/?ical=1",
+          "webURL": "https://keenenh.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Keene, NH",
+        "latitude": 42.9337,
+        "longitude": -72.2781,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "mayor",
+          "aldermen",
+          "council"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "accounts"
+        ],
+        "School": [
+          "school",
+          "education"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://keenenh.gov/feed/",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "rss",
+          "url": "https://keenenh.gov/comments/feed/",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "webNewsHTML",
+          "url": "https://keenenh.gov/news/",
           "defaultCategory": "Town News"
         }
       ]
