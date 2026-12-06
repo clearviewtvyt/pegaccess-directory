@@ -13,7 +13,7 @@ on:
       max_videos:
         description: 'Max new videos to transcribe per station'
         required: false
-        default: '2'
+        default: '5'
 
 permissions:
   contents: write
@@ -34,7 +34,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-          cache: 'pip'
 
       - name: Install FFmpeg & faster-whisper
         run: |
@@ -46,7 +45,7 @@ jobs:
         run: |
           python3 scripts/generate-chapters.py \
             --station "${{ inputs.station_id }}" \
-            --max-videos "${{ inputs.max_videos || '2' }}" \
+            --max-videos "${{ inputs.max_videos || '5' }}" \
             --model tiny.en
 
       - name: Commit & push updated chapters
