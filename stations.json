@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T00:54:00Z",
+  "updatedAt": "2026-12-06T01:04:26Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -15,14 +15,14 @@
       "contactEmail": "clearviewtvyt@gmail.com",
       "branding": {
         "bundledLogoName": "ClearviewLogo",
-        "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/wakefield-nh-clearview.png",
-        "logoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/wakefield-nh-clearview.png",
+        "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/wakefield-nh-clearview.jpg",
+        "logoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/wakefield-nh-clearview.jpg",
         "symbolName": "camera.aperture",
-        "primaryHex": "#7356B2",
-        "secondaryHex": "#A28ECB",
-        "ambientTopHex": "#382D5B",
-        "ambientMidHex": "#2B293E",
-        "ambientBottomHex": "#141426"
+        "primaryHex": "#4E4AA6",
+        "secondaryHex": "#6771DB",
+        "ambientTopHex": "#272855",
+        "ambientMidHex": "#1E2341",
+        "ambientBottomHex": "#101324"
       },
       "liveChannels": [
         {
@@ -153,12 +153,14 @@
       "websiteURL": "https://www.sanford.org/page/wssr-tv/",
       "branding": {
         "bundledLogoName": "WSSRLogo",
+        "remoteLogoURL": "https://cmsv2-assets.apptegy.net/uploads/2070/logo/2777/Sanford_Public_Schools__ME_logo_template_300.png",
+        "logoURL": "https://cmsv2-assets.apptegy.net/uploads/2070/logo/2777/Sanford_Public_Schools__ME_logo_template_300.png",
         "symbolName": "house.fill",
-        "primaryHex": "#1E88E5",
-        "secondaryHex": "#00ACC1",
-        "ambientTopHex": "#0E2A47",
-        "ambientMidHex": "#0C1829",
-        "ambientBottomHex": "#070D17"
+        "primaryHex": "#E92024",
+        "secondaryHex": "#E87578",
+        "ambientTopHex": "#6C151C",
+        "ambientMidHex": "#3A242C",
+        "ambientBottomHex": "#1F0F17"
       },
       "liveChannels": [],
       "vodProvider": {
@@ -244,11 +246,11 @@
         "remoteLogoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/laconia-nh-lrpa.png",
         "logoURL": "https://clearviewtvyt.github.io/pegaccess-directory/logos/laconia-nh-lrpa.png",
         "symbolName": "water.waves",
-        "primaryHex": "#4343A8",
-        "secondaryHex": "#5C418B",
-        "ambientTopHex": "#19193E",
-        "ambientMidHex": "#14141F",
-        "ambientBottomHex": "#0B0D14"
+        "primaryHex": "#0186E8",
+        "secondaryHex": "#FBAC08",
+        "ambientTopHex": "#054272",
+        "ambientMidHex": "#3E3013",
+        "ambientBottomHex": "#08192B"
       },
       "liveChannels": [
         {
@@ -342,94 +344,6 @@
       "agendaCenterURL": "https://www.laconianh.gov/AgendaCenter"
     },
     {
-      "id": "portland-me",
-      "stationName": "Portland Maine",
-      "shortBrandName": "CommunityTV",
-      "municipality": "Portland",
-      "state": "ME",
-      "groupType": "municipal",
-      "tagline": "Local Government & Community Media",
-      "websiteURL": "https://www.portlandmaine.gov/",
-      "contactEmail": "test@gmail.com",
-      "branding": {
-        "symbolName": "tree.fill",
-        "primaryHex": "#e9e22b",
-        "secondaryHex": "#1E5BB8",
-        "ambientTopHex": "#000000",
-        "ambientMidHex": "#0B0D14",
-        "ambientBottomHex": "#0B0D14"
-      },
-      "liveChannels": [
-        {
-          "id": "ch-1",
-          "name": "CommunityTV Live",
-          "shortLabel": "LIVE",
-          "subtitle": "New Town Live 24/7",
-          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/rochesternh/live/ch1/video.m3u8",
-          "requestHeaders": {
-            "Referer": "https://cloud.castus.tv/",
-            "Origin": "https://cloud.castus.tv"
-          }
-        }
-      ],
-      "vodProvider": {
-        "type": "civicClerk",
-        "tenantSlug": "portland-me",
-        "recentFeedURL": "https://portlandme.api.civicclerk.com/v1/Events?$top=35&$orderby=startDateTime%20desc",
-        "archiveWebURL": "https://portlandme.portal.civicclerk.com/"
-      },
-      "calendarSources": [
-        {
-          "id": "portlandme-civicclerk",
-          "label": "New Town Public Meetings",
-          "subtitle": "Agendas, boards & committees",
-          "type": "civicClerk",
-          "url": "https://portlandme.portal.civicclerk.com/",
-          "webURL": "https://portlandme.portal.civicclerk.com/"
-        }
-      ],
-      "weather": {
-        "displayName": "New Town, NH",
-        "latitude": 34.2356,
-        "longitude": -77.946,
-        "timeZone": "America/New_York"
-      },
-      "boardKeywords": {
-        "Select Board": [
-          "select board",
-          "selectmen"
-        ],
-        "School Board": [
-          "school"
-        ],
-        "Planning": [
-          "planning"
-        ],
-        "Budget": [
-          "budget"
-        ]
-      },
-      "boardOrder": [
-        "Select Board",
-        "School Board",
-        "Planning",
-        "Budget",
-        "Community"
-      ],
-      "bulletinSources": [
-        {
-          "type": "webNewsHTML",
-          "url": "https://www.portlandmaine.gov/in-the-news",
-          "defaultCategory": "City News"
-        },
-        {
-          "type": "inline",
-          "inlineItems": []
-        }
-      ],
-      "municipalWebsiteURL": "https://www.portlandmaine.gov"
-    },
-    {
       "id": "concord-nh-concordtv",
       "stationName": "ConcordTV",
       "shortBrandName": "ConcordTV",
@@ -440,12 +354,14 @@
       "tagline": "Concord's Community Media",
       "websiteURL": "https://www.yourconcordtv.org/",
       "branding": {
+        "remoteLogoURL": "http://www.yourconcordtv.org/wp-content/uploads/2022/05/ConcordTV-Logo-No-Channels.png",
+        "logoURL": "http://www.yourconcordtv.org/wp-content/uploads/2022/05/ConcordTV-Logo-No-Channels.png",
         "symbolName": "building.columns.fill",
-        "primaryHex": "#1592D5",
-        "secondaryHex": "#1D46AF",
-        "ambientTopHex": "#143343",
-        "ambientMidHex": "#111C22",
-        "ambientBottomHex": "#0B0D14"
+        "primaryHex": "#054468",
+        "secondaryHex": "#E8C71B",
+        "ambientTopHex": "#07253A",
+        "ambientMidHex": "#3A3617",
+        "ambientBottomHex": "#09131E"
       },
       "liveChannels": [
         {
@@ -612,12 +528,14 @@
       "tagline": "Rochester Government Channel",
       "websiteURL": "https://rochesternh.gov/govtv",
       "branding": {
+        "remoteLogoURL": "https://www.rochesternh.gov/sites/all/themes/custom/sites/rochesternh/vts_rochesternh/logo.png",
+        "logoURL": "https://www.rochesternh.gov/sites/all/themes/custom/sites/rochesternh/vts_rochesternh/logo.png",
         "symbolName": "tv.fill",
-        "primaryHex": "#2E7D4F",
-        "secondaryHex": "#1F5636",
-        "ambientTopHex": "#0F2A1B",
-        "ambientMidHex": "#0B0D14",
-        "ambientBottomHex": "#0B0D14"
+        "primaryHex": "#0A74B8",
+        "secondaryHex": "#47A146",
+        "ambientTopHex": "#093A5D",
+        "ambientMidHex": "#172E21",
+        "ambientBottomHex": "#091726"
       },
       "liveChannels": [
         {
@@ -683,88 +601,6 @@
         }
       ],
       "municipalWebsiteURL": "https://www.rochesternh.gov"
-    },
-    {
-      "id": "goffstown-nh-gtv",
-      "stationName": "Goffstown Television",
-      "shortBrandName": "GTV",
-      "municipality": "Goffstown",
-      "state": "NH",
-      "zipCode": "03045",
-      "groupType": "municipal",
-      "tagline": "Goffstown Community Television",
-      "websiteURL": "https://goffstownnh.gov/297/Goffstown-Television",
-      "branding": {
-        "symbolName": "tv.fill",
-        "primaryHex": "#1585D5",
-        "secondaryHex": "#1D3CAF",
-        "ambientTopHex": "#142F43",
-        "ambientMidHex": "#111B22",
-        "ambientBottomHex": "#0B0D14"
-      },
-      "liveChannels": [],
-      "vodProvider": {
-        "type": "youtube",
-        "recentFeedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwmoa7ssnW9p1hdQEiCt3bQ",
-        "archiveWebURL": "https://www.youtube.com/channel/UCwmoa7ssnW9p1hdQEiCt3bQ"
-      },
-      "calendarSources": [
-        {
-          "id": "cal-35",
-          "label": "Town Meetings",
-          "subtitle": "Meetings & events",
-          "type": "ical",
-          "url": "https://goffstownnh.gov/common/modules/iCalendar/iCalendar.aspx?catID=35&feed=calendar"
-        },
-        {
-          "id": "cal-14",
-          "label": "Goffstown Calendar",
-          "subtitle": "Meetings & events",
-          "type": "ical",
-          "url": "https://goffstownnh.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar"
-        }
-      ],
-      "weather": {
-        "displayName": "Goffstown, NH",
-        "latitude": 43.0201,
-        "longitude": -71.6003,
-        "timeZone": "America/New_York"
-      },
-      "boardKeywords": {
-        "Select Board": [
-          "select board",
-          "selectmen"
-        ],
-        "School Board": [
-          "school"
-        ],
-        "Planning": [
-          "planning"
-        ],
-        "Budget": [
-          "budget"
-        ]
-      },
-      "boardOrder": [
-        "Select Board",
-        "School Board",
-        "Planning",
-        "Budget",
-        "Community"
-      ],
-      "bulletinSources": [
-        {
-          "type": "rss",
-          "url": "https://goffstownnh.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
-          "defaultCategory": "Town News"
-        },
-        {
-          "type": "inline",
-          "inlineItems": []
-        }
-      ],
-      "municipalWebsiteURL": "https://www.goffstownnh.gov",
-      "agendaCenterURL": "https://www.goffstownnh.gov/AgendaCenter"
     },
     {
       "id": "chester-nh-pact",
@@ -984,11 +820,11 @@
         "remoteLogoURL": "https://gocat.org/About/wp-content/uploads/2024/04/gocat-live-logo-2.png",
         "logoURL": "https://gocat.org/About/wp-content/uploads/2024/04/gocat-live-logo-2.png",
         "symbolName": "tv",
-        "primaryHex": "#3B82F6",
-        "secondaryHex": "#2563EB",
-        "ambientTopHex": "#172E55",
-        "ambientMidHex": "#101D35",
-        "ambientBottomHex": "#090D16"
+        "primaryHex": "#69839A",
+        "secondaryHex": "#9A0B0D",
+        "ambientTopHex": "#334150",
+        "ambientMidHex": "#290D14",
+        "ambientBottomHex": "#131923"
       },
       "liveChannels": [
         {
@@ -1089,11 +925,11 @@
         "remoteLogoURL": "https://www.manchesternh.gov/Portals/2/M_logo.png?ver=2020-06-17-084650-373",
         "logoURL": "https://www.manchesternh.gov/Portals/2/M_logo.png?ver=2020-06-17-084650-373",
         "symbolName": "tv",
-        "primaryHex": "#3B82F6",
-        "secondaryHex": "#2563EB",
-        "ambientTopHex": "#172E55",
-        "ambientMidHex": "#101D35",
-        "ambientBottomHex": "#090D16"
+        "primaryHex": "#154898",
+        "secondaryHex": "#0D86CB",
+        "ambientTopHex": "#0E274F",
+        "ambientMidHex": "#0A283E",
+        "ambientBottomHex": "#0A1323"
       },
       "liveChannels": [
         {
@@ -1230,11 +1066,11 @@
         "remoteLogoURL": "https://www.brattleborotv.org/wp-content/uploads/2025/04/BCTVLogo2017_TextSide-300x102.png",
         "logoURL": "https://www.brattleborotv.org/wp-content/uploads/2025/04/BCTVLogo2017_TextSide-300x102.png",
         "symbolName": "tv",
-        "primaryHex": "#3B82F6",
-        "secondaryHex": "#2563EB",
-        "ambientTopHex": "#172E55",
-        "ambientMidHex": "#101D35",
-        "ambientBottomHex": "#090D16"
+        "primaryHex": "#02A6DA",
+        "secondaryHex": "#46BCD9",
+        "ambientTopHex": "#06506C",
+        "ambientMidHex": "#163341",
+        "ambientBottomHex": "#081C2A"
       },
       "liveChannels": [
         {
