@@ -1,6 +1,6 @@
 {
   "stationId": "laconia-nh-lrpa",
-  "updatedAt": "2026-12-06T09:10:16Z",
+  "updatedAt": "2026-12-07T18:22:35Z",
   "videos": {
     "6abc6437b8ef06000254114f": [
       {
@@ -86,6 +86,152 @@
       {
         "title": "Adjournment",
         "startSeconds": 2107
+      }
+    ],
+    "6ab14f0a49b525000234c895": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 22
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 51
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 70
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1854
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 2441
+      },
+      {
+        "title": "Administrator Report",
+        "startSeconds": 2811
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 5449
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 5617
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 5664
+      }
+    ],
+    "6aaca351a0767100026ce003": [
+      {
+        "title": "New Business",
+        "startSeconds": 3171
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 5518
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 5802
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 6186
+      },
+      {
+        "title": "Committee Reports",
+        "startSeconds": 8085
+      }
+    ],
+    "6aa894b11f9b2400020d7d39": [
+      {
+        "title": "Call to Order",
+        "startSeconds": 607
+      },
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 611
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 860
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1252
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 3305
+      },
+      {
+        "title": "Committee Reports",
+        "startSeconds": 3665
+      },
+      {
+        "title": "Administrator Report",
+        "startSeconds": 3780
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 4112
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 4261
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 5278
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 5297
+      }
+    ],
+    "6aa894dc1f9b2400020d7d3d": [
+      {
+        "title": "Roll Call",
+        "startSeconds": 32
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1762
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 2042
+      }
+    ],
+    "6aa35b9dcc1c1a0002afc146": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 0
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 85
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 123
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 180
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 770
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2519
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "stationId": "wakefield-nh-clearview",
-  "updatedAt": "2026-12-06T08:52:40Z",
+  "updatedAt": "2026-12-07T17:49:51Z",
   "videos": {
     "6b12115aea2bd10002fc37dc": [
       {
@@ -70,6 +70,138 @@
       {
         "title": "Public Comment",
         "startSeconds": 2736
+      }
+    ],
+    "6b078b0a0f3513000282d20f": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 19
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 51
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 2665
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 2925
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2931
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 4462
+      }
+    ],
+    "6aff9e7f5f70e7f5ace72c26": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 23
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 719
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 2444
+      }
+    ],
+    "6afdd4c4309aaef2a3379862": [
+      {
+        "title": "Call to Order",
+        "startSeconds": 6
+      },
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 16
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1038
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 2254
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 2827
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 3446
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 3476
+      }
+    ],
+    "6af6778e3466418828dbc5cd": [
+      {
+        "title": "Adjournment",
+        "startSeconds": 7683
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 8126
+      }
+    ],
+    "6af66934dad47cd185865b18": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 1922
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 4235
+      }
+    ],
+    "6af26efe1413998bdf1deafe": [
+      {
+        "title": "Public Hearing",
+        "startSeconds": 257
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 335
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 635
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 717
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 1383
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 1399
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1564
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 1708
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2923
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 3057
       }
     ]
   }

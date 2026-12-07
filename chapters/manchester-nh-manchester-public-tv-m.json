@@ -1,6 +1,6 @@
 {
   "stationId": "manchester-nh-manchester-public-tv-m",
-  "updatedAt": "2026-12-06T09:31:35Z",
+  "updatedAt": "2026-12-07T18:40:25Z",
   "videos": {
     "6b1200381f327b0002b0b3a6": [
       {
@@ -30,6 +30,68 @@
       {
         "title": "Adjournment",
         "startSeconds": 2617
+      }
+    ],
+    "6b11ffe504f2f100022c91ea": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 204
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 3787
+      }
+    ],
+    "6b109ce1f4dfda0002e07c7f": [
+      {
+        "title": "Call to Order",
+        "startSeconds": 0
+      },
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 263
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 417
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 2641
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 3021
+      },
+      {
+        "title": "Call to Order",
+        "startSeconds": 3573
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 3627
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 4177
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 4301
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 4607
+      }
+    ],
+    "6b10911a8f05d000027a390e": [
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 231
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 248
       }
     ]
   }
