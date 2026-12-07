@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T01:07:15Z",
+  "updatedAt": "2026-12-07T12:41:57Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -679,102 +679,6 @@
         {
           "type": "webNewsHTML",
           "url": "https://www.manchesternh.gov/",
-          "defaultCategory": "Town News"
-        }
-      ]
-    },
-    {
-      "id": "south-portland-me-spc-tv-south-portl",
-      "stationName": "SPC-TV — South Portland Community TV",
-      "shortBrandName": "SPC-TV — South Portland Community TV",
-      "municipality": "South Portland",
-      "state": "ME",
-      "zipCode": "04106",
-      "groupType": "municipal",
-      "tagline": "South Portland, ME Community Media",
-      "websiteURL": "https://www.southportland.gov/457/SPC-TV",
-      "municipalWebsiteURL": "https://www.southportland.gov",
-      "agendaCenterURL": "https://www.southportland.gov/AgendaCenter",
-      "branding": {
-        "remoteLogoURL": "https://wacm-nh.org/wp-content/uploads/2026/09/WACM_LOGOTAG_color.png",
-        "logoURL": "https://wacm-nh.org/wp-content/uploads/2026/09/WACM_LOGOTAG_color.png",
-        "symbolName": "tv",
-        "primaryHex": "#1B4967",
-        "secondaryHex": "#418ABD",
-        "ambientTopHex": "#11273A",
-        "ambientMidHex": "#15293B",
-        "ambientBottomHex": "#0B131E"
-      },
-      "liveChannels": [],
-      "vodProvider": {
-        "type": "youtube",
-        "archiveWebURL": "https://www.youtube.com/@WACM-Wolfeboro",
-        "channelID": "UC5N_32r0_-c2UU1e_wUOfqw"
-      },
-      "calendarSources": [
-        {
-          "id": "cal-1",
-          "label": "Town Calendar",
-          "type": "ical",
-          "url": "https://www.southportland.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
-          "webURL": "https://www.southportland.gov/calendar.aspx"
-        },
-        {
-          "id": "cal-1",
-          "label": "Town Calendar",
-          "type": "ical",
-          "url": "https://www.wolfeboronh.us/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
-          "webURL": "https://www.wolfeboronh.us/calendar.aspx"
-        }
-      ],
-      "weather": {
-        "displayName": "South Portland, ME",
-        "latitude": 43.6415,
-        "longitude": -70.2409,
-        "timeZone": "America/New_York"
-      },
-      "boardKeywords": {
-        "City Council": [
-          "city council",
-          "mayor",
-          "aldermen",
-          "council"
-        ],
-        "Planning": [
-          "planning"
-        ],
-        "Zoning": [
-          "zoning",
-          "zba",
-          "appeals"
-        ],
-        "Finance": [
-          "finance",
-          "budget",
-          "accounts"
-        ],
-        "School": [
-          "school",
-          "education"
-        ]
-      },
-      "boardOrder": [
-        "City Council",
-        "Planning",
-        "Zoning",
-        "Finance",
-        "School",
-        "Community"
-      ],
-      "bulletinSources": [
-        {
-          "type": "rss",
-          "url": "https://www.wolfeboronh.us/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
-          "defaultCategory": "Town News"
-        },
-        {
-          "type": "rss",
-          "url": "https://www.southportland.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
           "defaultCategory": "Town News"
         }
       ]
