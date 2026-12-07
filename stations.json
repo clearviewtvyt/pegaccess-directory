@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:42:05Z",
+  "updatedAt": "2026-12-07T22:04:28Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -679,6 +679,82 @@
         {
           "type": "webNewsHTML",
           "url": "https://www.manchesternh.gov/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "sanford-me-wssrtv-sanford-springvale",
+      "stationName": "WSSRTV — Sanford Springvale",
+      "shortBrandName": "WSSRTV — Sanford Springvale",
+      "municipality": "Sanford",
+      "state": "ME",
+      "zipCode": "04073",
+      "groupType": "municipal",
+      "tagline": "Sanford, ME Community Media",
+      "websiteURL": "https://www.wssrtv.org",
+      "municipalWebsiteURL": "https://www.sanfordmaine.org",
+      "agendaCenterURL": "https://sanfordmaine.granicus.com/ViewPublisher.php?view_id=1",
+      "branding": {
+        "remoteLogoURL": "https://www.sanfordmaine.org/_assets_/images/logo.png",
+        "logoURL": "https://www.sanfordmaine.org/_assets_/images/logo.png",
+        "symbolName": "tv",
+        "primaryHex": "#021F90",
+        "secondaryHex": "#E45050",
+        "ambientTopHex": "#06154C",
+        "ambientMidHex": "#391C23",
+        "ambientBottomHex": "#080F22"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "townHallStreams",
+        "tenantSlug": "sanfordme",
+        "archiveWebURL": "https://townhallstreams.com/towns/sanfordme"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Sanford, ME",
+        "latitude": 43.4393,
+        "longitude": -70.7742,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "mayor",
+          "aldermen",
+          "council"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "accounts"
+        ],
+        "School": [
+          "school",
+          "education"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.sanfordmaine.org/rss.xml",
           "defaultCategory": "Town News"
         }
       ]
