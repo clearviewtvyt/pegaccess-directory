@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T22:04:28Z",
+  "updatedAt": "2026-12-08T02:00:17Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -755,6 +755,129 @@
         {
           "type": "rss",
           "url": "https://www.sanfordmaine.org/rss.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "andover-ma-andovertv",
+      "stationName": "AndoverTV",
+      "shortBrandName": "AndoverTV",
+      "municipality": "Andover",
+      "state": "MA",
+      "zipCode": "01810",
+      "groupType": "municipal",
+      "tagline": "Andover, MA Community Media",
+      "websiteURL": "https://www.andovertv.org",
+      "municipalWebsiteURL": "https://andoverma.gov",
+      "agendaCenterURL": "https://andoverma.gov/agendacenter",
+      "branding": {
+        "remoteLogoURL": "https://andover46.com/Andover46_primary-logo_rgb_reverse.webp",
+        "logoURL": "https://andover46.com/Andover46_primary-logo_rgb_reverse.webp",
+        "symbolName": "tv",
+        "primaryHex": "#F9E305",
+        "secondaryHex": "#272305",
+        "ambientTopHex": "#736B0F",
+        "ambientMidHex": "#101212",
+        "ambientBottomHex": "#212214"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-60999a74468fa80008e746db",
+          "name": "Public",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/andover/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          },
+          "shortLabel": "Public",
+          "subtitle": "Live Broadcast"
+        },
+        {
+          "id": "castus-60999a990c87060008d938de",
+          "name": "Education",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/andover/live/ch2/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          },
+          "shortLabel": "Education",
+          "subtitle": "Live Broadcast"
+        },
+        {
+          "id": "castus-60999aa976efb100088942d0",
+          "name": "Government",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/andover/live/ch3/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          },
+          "shortLabel": "Government",
+          "subtitle": "Live Broadcast"
+        }
+      ],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "andover",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/5f62ac28dc991100076eee36/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/5f62ac28dc991100076eee36/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/andover?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://andoverma.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://andoverma.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Andover, MA",
+        "latitude": 42.6584,
+        "longitude": -71.137,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Selectmen": [
+          "selectmen",
+          "select board",
+          "bos"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals"
+        ],
+        "Budget": [
+          "budget",
+          "finance"
+        ],
+        "School": [
+          "school",
+          "sau"
+        ]
+      },
+      "boardOrder": [
+        "Selectmen",
+        "Planning",
+        "Zoning",
+        "Budget",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://andoverma.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
           "defaultCategory": "Town News"
         }
       ]
