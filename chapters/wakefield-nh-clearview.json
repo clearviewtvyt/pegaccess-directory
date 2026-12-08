@@ -1,6 +1,6 @@
 {
   "stationId": "wakefield-nh-clearview",
-  "updatedAt": "2026-12-07T17:49:51Z",
+  "updatedAt": "2026-12-08T09:41:18Z",
   "videos": {
     "6b12115aea2bd10002fc37dc": [
       {
@@ -202,6 +202,116 @@
       {
         "title": "Adjournment",
         "startSeconds": 3057
+      }
+    ],
+    "6aed36f62b64130fb2b8aab3": [
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 4481
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 5025
+      }
+    ],
+    "6aed2c8caa25df75fffbc588": [
+      {
+        "title": "Old Business",
+        "startSeconds": 44
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 114
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 2732
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 3814
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 3929
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 4009
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 4402
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 4633
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 4903
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 5000
+      }
+    ],
+    "6aecf858d108dbf3516e8e8e": [
+      {
+        "title": "Old Business",
+        "startSeconds": 464
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 2142
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 5573
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 7501
+      }
+    ],
+    "6ae361128fc88700022eff50": [
+      {
+        "title": "New Business",
+        "startSeconds": 122
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 671
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 1131
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 1397
+      }
+    ],
+    "6ae29591487edad3abefc26c": [
+      {
+        "title": "New Business",
+        "startSeconds": 2436
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 2442
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 2898
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 3575
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 3664
       }
     ]
   }

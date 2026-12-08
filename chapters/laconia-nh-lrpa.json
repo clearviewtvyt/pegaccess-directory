@@ -1,6 +1,6 @@
 {
   "stationId": "laconia-nh-lrpa",
-  "updatedAt": "2026-12-07T18:22:35Z",
+  "updatedAt": "2026-12-08T10:00:04Z",
   "videos": {
     "6abc6437b8ef06000254114f": [
       {
@@ -232,6 +232,92 @@
       {
         "title": "Public Comment",
         "startSeconds": 2519
+      }
+    ],
+    "6a99b95bdd6a7100023bd78a": [
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 130
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1890
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 4650
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 4867
+      }
+    ],
+    "6a996475b6e37e0002dd2324": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 713
+      },
+      {
+        "title": "Committee Reports",
+        "startSeconds": 5700
+      }
+    ],
+    "6a98d4978d35aa000208b17c": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 18
+      },
+      {
+        "title": "Committee Reports",
+        "startSeconds": 1195
+      }
+    ],
+    "6a9804d66eda26000261586e": [
+      {
+        "title": "Public Hearing",
+        "startSeconds": 2350
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 4639
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 7142
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 8819
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 8851
+      }
+    ],
+    "6a8f745de21d530002894fb7": [
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 96
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 143
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 244
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 654
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 784
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 1387
       }
     ]
   }

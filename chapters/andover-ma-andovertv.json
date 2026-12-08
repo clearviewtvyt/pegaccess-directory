@@ -1,0 +1,16 @@
+{
+  "stationId": "andover-ma-andovertv",
+  "updatedAt": "2026-12-08T10:29:01Z",
+  "videos": {
+    "6b073baf83b15c9cfc7785f6": [
+      {
+        "title": "Public Hearing",
+        "startSeconds": 5669
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 6160
+      }
+    ]
+  }
+}
