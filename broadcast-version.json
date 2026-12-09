@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.1.3",
+  "latestVersion": "7.1.4",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.1.3",
-  "asarSha256": "f573ed2dba06024eea66a87d3af4889f218dbf2baa3e7149cf597752addf8fe6",
-  "updatedAt": "2026-12-09T15:56:04Z",
-  "notes": "PEGAccess Broadcast Studio v7.1.3 — fixes multi-town calendar sync (browser User-Agent for CivicPlus iCal feeds, Laconia City Council catID=14, Concord City Council catID=25 + all boards, SAU 101 School Board iCal fallback + default-on for Wakefield, Manchester Mayor & Aldermen and Gorham Town Council board names, and live sync status updates)."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.1.4",
+  "asarSha256": "ea506b3b630b6d2b5db85a43c35b00cff05043a51b275e0467045a507bbb1186",
+  "updatedAt": "2026-12-09T16:03:33Z",
+  "notes": "PEGAccess Broadcast Studio v7.1.4 — fixes town logos (accepts Electron IPC data:image/ URLs & auto-loads active town logo on startup) and removes the legacy WEATHER / LIVE HD box across all visual themes."
 }
