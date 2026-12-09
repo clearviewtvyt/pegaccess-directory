@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.2.1",
+  "latestVersion": "7.2.2",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.2.1",
-  "asarSha256": "b2af9ce08c81bc5dba7c21bb51250e6f926529f4326a202dff29d43ab513a9c1",
-  "updatedAt": "2026-12-09T16:31:29.013Z",
-  "notes": "v7.2.1: Auto-scrape town calendars on startup, refresh stations.json feeds automatically, Cloudflare BrowserWindow fallback for Rochester/Gorham/Wakefield, and fixed Laconia/Concord/Andover CivicPlus calendar catIDs."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.2.2",
+  "asarSha256": "d13efbed455b46a77d3cbe70cac7c50a8ff2ed1a01c91795298105a7f4492539",
+  "updatedAt": "2026-12-09T17:30:44.831Z",
+  "notes": "v7.2.2: Fixed Concord/Rochester/Laconia board lists (City Council, Planning, Zoning, Heritage) and upgraded Regular Board Schedule auto-derivation to detect recurring patterns across upcoming months."
 }

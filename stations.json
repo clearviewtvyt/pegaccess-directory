@@ -227,6 +227,7 @@
       },
       "boardKeywords": {
         "City Council": [
+          "city council",
           "council"
         ],
         "School": [
@@ -234,12 +235,21 @@
         ],
         "Planning": [
           "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba"
+        ],
+        "Heritage": [
+          "heritage"
         ]
       },
       "boardOrder": [
         "City Council",
-        "School",
         "Planning",
+        "Zoning",
+        "Heritage",
+        "School",
         "Community"
       ],
       "bulletinSources": [
@@ -368,13 +378,20 @@
           "planning"
         ],
         "Budget": [
-          "budget"
+          "budget",
+          "finance",
+          "fiscal"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba"
         ]
       },
       "boardOrder": [
-        "Select Board",
-        "School Board",
+        "City Council",
         "Planning",
+        "Zoning",
+        "School Board",
         "Budget",
         "Community"
       ],
@@ -454,13 +471,19 @@
           "planning"
         ],
         "Budget": [
-          "budget"
+          "budget",
+          "finance"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba"
         ]
       },
       "boardOrder": [
-        "Select Board",
-        "School Board",
+        "City Council",
         "Planning",
+        "Zoning",
+        "School Board",
         "Budget",
         "Community"
       ],
