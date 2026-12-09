@@ -1,6 +1,6 @@
 {
   "stationId": "wakefield-nh-clearview",
-  "updatedAt": "2026-12-08T09:41:18Z",
+  "updatedAt": "2026-12-09T14:14:47Z",
   "videos": {
     "6b12115aea2bd10002fc37dc": [
       {
@@ -312,6 +312,94 @@
       {
         "title": "Old Business",
         "startSeconds": 3664
+      }
+    ],
+    "6ae0b09e5162136cb7c10f3a": [
+      {
+        "title": "Correspondence",
+        "startSeconds": 1160
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 2981
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 3623
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 4371
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 5253
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 5272
+      }
+    ],
+    "6ada54e8e43980ae06d5ffff": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 59
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 7832
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 8915
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 9608
+      }
+    ],
+    "6ad16fd8d5d98600020434cd": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 1200
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 3863
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 4257
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 4384
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 4498
+      }
+    ],
+    "6ad023138938f200028e74de": [
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 357
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 722
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 2017
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 2304
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 5304
       }
     ]
   }

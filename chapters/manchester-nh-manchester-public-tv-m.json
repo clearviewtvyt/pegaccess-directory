@@ -1,6 +1,6 @@
 {
   "stationId": "manchester-nh-manchester-public-tv-m",
-  "updatedAt": "2026-12-07T18:40:25Z",
+  "updatedAt": "2026-12-09T14:44:25Z",
   "videos": {
     "6b1200381f327b0002b0b3a6": [
       {
@@ -92,6 +92,36 @@
       {
         "title": "Roll Call",
         "startSeconds": 248
+      }
+    ],
+    "6b1899cf2d9e1a00021899a3": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 307
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 621
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 930
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1603
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2061
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 3308
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 3323
       }
     ]
   }

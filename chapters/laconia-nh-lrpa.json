@@ -1,6 +1,6 @@
 {
   "stationId": "laconia-nh-lrpa",
-  "updatedAt": "2026-12-08T10:00:04Z",
+  "updatedAt": "2026-12-09T14:32:26Z",
   "videos": {
     "6abc6437b8ef06000254114f": [
       {
@@ -318,6 +318,112 @@
       {
         "title": "Adjournment",
         "startSeconds": 1387
+      }
+    ],
+    "6a8cf24dff250a00026d83f8": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 55
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2610
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 2672
+      }
+    ],
+    "6a886a30aefce10002bdbb7c": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 5802
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 6356
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 6415
+      }
+    ],
+    "6a865de537806800024da1ed": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 2248
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 2437
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2595
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 2760
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 3425
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 3855
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 5039
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 6916
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 6925
+      }
+    ],
+    "6a85e0aa3e5d750002ca3409": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 111
+      },
+      {
+        "title": "Committee Reports",
+        "startSeconds": 132
+      },
+      {
+        "title": "Administrator Report",
+        "startSeconds": 372
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 3648
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 3782
+      }
+    ],
+    "6a84c181f9a8650002558b73": [
+      {
+        "title": "Roll Call",
+        "startSeconds": 0
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 92
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2910
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 2998
       }
     ]
   }
