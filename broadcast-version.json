@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.1.5",
+  "latestVersion": "7.2.0",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.1.5",
-  "asarSha256": "fd75942ad32a1ee896c271bac376d3608bca9dbb9dcd5cd5e5c9a64909709c94",
-  "updatedAt": "2026-12-09T16:05:24Z",
-  "notes": "PEGAccess Broadcast Studio v7.1.5 — locks the desktop studio window so the top bar, 16:9 program monitor, scene switcher, and Record 1080p transport stay fixed on screen while only the right inspector panel scrolls."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.2.0",
+  "asarSha256": "85c61fddf890634331cc5f9915d2c965387ef2f97b03725f8e18d0f56922556d",
+  "updatedAt": "2026-12-09T16:25:21.797Z",
+  "notes": "v7.2.0: True end-to-end 4K UHD & Retina HiDPI rendering, Meeting Night shortcuts & pinned Speaker Queue strip, offline vector QR codes on Scenes 5/6 & Slates, auto-publish 7-Day & Radar cards to PEGAccess iOS/Android, Multi-Town Hub Batch Export, and Per-Feed Calendar Health Inspector."
 }
