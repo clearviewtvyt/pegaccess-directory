@@ -1,6 +1,6 @@
 {
   "stationId": "wakefield-nh-clearview",
-  "updatedAt": "2026-12-09T14:14:47Z",
+  "updatedAt": "2026-12-09T21:46:21Z",
   "videos": {
     "6b12115aea2bd10002fc37dc": [
       {
@@ -400,6 +400,112 @@
       {
         "title": "Adjournment",
         "startSeconds": 5304
+      }
+    ],
+    "6ac67f299a09ae3cad6c4e4d": [
+      {
+        "title": "Call to Order",
+        "startSeconds": 28
+      },
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 35
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 78
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 2418
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 3449
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 4150
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 4748
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 6369
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 6390
+      }
+    ],
+    "6abb085d5d2df30002fd3df3": [
+      {
+        "title": "Correspondence",
+        "startSeconds": 191
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 310
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 862
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 1358
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 2907
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 2910
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 4119
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 4131
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 4705
+      }
+    ],
+    "6ab53d3ee5ddd40002b8491e": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 152
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 379
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 574
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 825
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 1081
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 1482
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1703
       }
     ]
   }
