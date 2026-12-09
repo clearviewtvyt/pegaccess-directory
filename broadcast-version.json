@@ -1,8 +1,8 @@
 {
-  "latestVersion": "6.6.1",
+  "latestVersion": "6.7.0",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=6.6.1",
-  "asarSha256": "70f971f70df27acfc123a3d74a14b9ad5373587acf069e22e7f901c22222c7d0",
-  "updatedAt": "2026-12-09T03:35:00Z",
-  "notes": "PEGAccess Broadcast Studio v6.6.1 — fixes canvas scene rendering on PEGAccess Slate & per-town themes and replaces the legacy aperture watermark with the PEGAccess 3-chevron mark."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=6.7.0",
+  "asarSha256": "f846e4ded7a6d25fb1d834ca776559ad92a1b89dbd0b5cd7efd5d7b2fe6ba978",
+  "updatedAt": "2026-12-09T03:48:08Z",
+  "notes": "PEGAccess Broadcast Studio v6.7.0 — universal multi-town iCal calendar sync, dynamic per-town closing chips, first-run station onboarding, and automated palette tests."
 }
