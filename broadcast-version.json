@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.1.4",
+  "latestVersion": "7.1.5",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.1.4",
-  "asarSha256": "ea506b3b630b6d2b5db85a43c35b00cff05043a51b275e0467045a507bbb1186",
-  "updatedAt": "2026-12-09T16:03:33Z",
-  "notes": "PEGAccess Broadcast Studio v7.1.4 — fixes town logos (accepts Electron IPC data:image/ URLs & auto-loads active town logo on startup) and removes the legacy WEATHER / LIVE HD box across all visual themes."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.1.5",
+  "asarSha256": "fd75942ad32a1ee896c271bac376d3608bca9dbb9dcd5cd5e5c9a64909709c94",
+  "updatedAt": "2026-12-09T16:05:24Z",
+  "notes": "PEGAccess Broadcast Studio v7.1.5 — locks the desktop studio window so the top bar, 16:9 program monitor, scene switcher, and Record 1080p transport stay fixed on screen while only the right inspector panel scrolls."
 }
