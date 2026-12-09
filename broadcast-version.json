@@ -1,8 +1,8 @@
 {
-  "latestVersion": "6.8.2",
+  "latestVersion": "6.8.3",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=6.8.2",
-  "asarSha256": "45709ea19509bc4e022f667cfa477e376a7217c4de89e2006ad7aee81c52b071",
-  "updatedAt": "2026-12-09T04:04:49Z",
-  "notes": "PEGAccess Broadcast Studio v6.8.2 — switching towns now cleanly resets & syncs Town Calendar, Meeting Schedule, and Town Info for every town in PEGAccess."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=6.8.3",
+  "asarSha256": "5977e201a5e01b3641c49dc2d01d5840adf3ec37237c18b69e1f0f9bd75e1c25",
+  "updatedAt": "2026-12-09T04:11:12Z",
+  "notes": "PEGAccess Broadcast Studio v6.8.3 — automatically derives real recurring meeting nights & times for Regular Board Schedule from each town's synced calendar and removes duplicate website URLs in Scene 5."
 }
