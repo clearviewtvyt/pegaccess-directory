@@ -1,8 +1,8 @@
 {
-  "latestVersion": "6.8.0",
+  "latestVersion": "6.8.1",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=6.8.0",
-  "asarSha256": "16fc19d63235d380bec23708b917af38d80a44edefaca2e9d44c68867ab40c0e",
-  "updatedAt": "2026-12-09T03:53:51Z",
-  "notes": "PEGAccess Broadcast Studio v6.8.0 — in-app Studio sign-in, 1-click 7-Day Weather Card publishing, 3 Graphics Packages (Classic/Editorial/Minimal), custom scene expiration dates, and Windows 1-click auto-updater."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=6.8.1",
+  "asarSha256": "5373376d191b8acd78f44f9b0fc212f9eb1711a79c5eac38da2d5bca95a3bbbf",
+  "updatedAt": "2026-12-09T04:02:29Z",
+  "notes": "PEGAccess Broadcast Studio v6.8.1 — fixes Regular Board Schedule 'Town Board' bug, Community Notices/Closings schemas, CORS-free station logos, Andover contrast guard, and Drupal/CivicClerk calendar sync for all 8 PEGAccess towns."
 }
