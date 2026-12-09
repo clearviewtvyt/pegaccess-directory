@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T15:55:41Z",
+  "updatedAt": "2026-12-09T23:57:25Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -947,6 +947,87 @@
         {
           "type": "rss",
           "url": "https://andoverma.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "brattleboro-vt-bctv-brattleboro-comm",
+      "stationName": "BCTV — Brattleboro Community TV",
+      "shortBrandName": "BCTV — Brattleboro Community TV",
+      "municipality": "Brattleboro",
+      "state": "VT",
+      "zipCode": "05301",
+      "groupType": "municipal",
+      "tagline": "Brattleboro, VT Community Media",
+      "websiteURL": "https://www.brattleborotv.org",
+      "municipalWebsiteURL": "https://brattleboro.gov",
+      "branding": {
+        "remoteLogoURL": "https://www.brattleborotv.org/wp-content/uploads/2025/04/BCTVLogo2017_TextSide-300x102.png",
+        "logoURL": "https://www.brattleborotv.org/wp-content/uploads/2025/04/BCTVLogo2017_TextSide-300x102.png",
+        "symbolName": "tv",
+        "primaryHex": "#02A6DA",
+        "secondaryHex": "#46BCD9",
+        "ambientTopHex": "#06506C",
+        "ambientMidHex": "#163341",
+        "ambientBottomHex": "#081C2A"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "Live Channel 1",
+          "hlsURL": "https://livestream.telvue.com/mediafactory3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
+        }
+      ],
+      "vodProvider": {
+        "type": "youtube",
+        "archiveWebURL": "https://www.youtube.com/channel/UCMUtqU7MJVqCwbWNfBdSrxQ",
+        "channelID": "UCMUtqU7MJVqCwbWNfBdSrxQ"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Brattleboro, VT",
+        "latitude": 42.8509,
+        "longitude": -72.5579,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Selectmen": [
+          "selectmen",
+          "select board",
+          "bos"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals"
+        ],
+        "Budget": [
+          "budget",
+          "finance"
+        ],
+        "School": [
+          "school",
+          "sau"
+        ]
+      },
+      "boardOrder": [
+        "Selectmen",
+        "Planning",
+        "Zoning",
+        "Budget",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://brattleboro.gov/rss.php",
           "defaultCategory": "Town News"
         }
       ]
