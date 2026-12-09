@@ -317,9 +317,9 @@
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
-        "Select Board": [
-          "select board",
-          "selectmen"
+        "City Council": [
+          "city council",
+          "council"
         ],
         "School Board": [
           "school"
@@ -403,9 +403,9 @@
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
-        "Select Board": [
-          "select board",
-          "selectmen"
+        "City Council": [
+          "city council",
+          "council"
         ],
         "School Board": [
           "school"
@@ -648,10 +648,10 @@
         "timeZone": "America/New_York"
       },
       "boardKeywords": {
-        "Selectmen": [
-          "selectmen",
-          "select board",
-          "bos"
+        "Mayor & Aldermen": [
+          "aldermen",
+          "mayor",
+          "bma"
         ],
         "Planning": [
           "planning"
