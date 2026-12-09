@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.3.0",
+  "latestVersion": "7.3.1",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.3.0",
-  "asarSha256": "f01231ba1948bc77428d37dfd4a3266f3046f780f2919fea73b14d79a02c17f6",
-  "updatedAt": "2026-12-09T20:24:37Z",
-  "notes": "PEGAccess Broadcast Studio v7.3.0: a cleaner right-hand panel. Each section is one row with a plain name and summary, grouped under headers, with on/off switches in the row and a Find a setting box (Cmd/Ctrl+K)."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.3.1",
+  "asarSha256": "ca67dc663c4942c2ac1b6e6c98d6a300f1c3367a980fa25f5d01c9d5bdbeb9be",
+  "updatedAt": "2026-12-09T20:35:27Z",
+  "notes": "PEGAccess Broadcast Studio v7.3.1: the right panel is back to the 7.2.2 layout with switches in section headers and a Find a setting box (Cmd/Ctrl+K); the preview fills its frame with no black bars."
 }
