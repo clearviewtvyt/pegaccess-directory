@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.2.3",
+  "latestVersion": "7.3.0",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.2.3",
-  "asarSha256": "cefcc9e3679af08a0e9f79444b3ab708250161ed67937e9a58ae11c9e7938544",
-  "updatedAt": "2026-12-09T17:52:25Z",
-  "notes": "PEGAccess Broadcast Studio v7.2.3: the board schedule card shows the boards your town's calendar actually has, instead of 'Dates posted at'. The version label in Setup now shows the real version."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.3.0",
+  "asarSha256": "f01231ba1948bc77428d37dfd4a3266f3046f780f2919fea73b14d79a02c17f6",
+  "updatedAt": "2026-12-09T20:24:37Z",
+  "notes": "PEGAccess Broadcast Studio v7.3.0: a cleaner right-hand panel. Each section is one row with a plain name and summary, grouped under headers, with on/off switches in the row and a Find a setting box (Cmd/Ctrl+K)."
 }
