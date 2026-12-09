@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.0.1",
+  "latestVersion": "7.1.0",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.0.1",
-  "asarSha256": "7ee659ece3251800de0821a7607079f4f99fa3708aaa3a48a20a90fa41a2f518",
-  "updatedAt": "2026-12-09T04:40:35Z",
-  "notes": "PEGAccess Broadcast Studio v7.0.1 — full-month CivicClerk calendar sync, real city board labels (Mayor & Aldermen / City Council), automatic ticker refresh on sync, and white-label Town tab cleanup."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.1.0",
+  "asarSha256": "cab7fd8faa555e253b5631d423789adec9bc3c4d4424cad515f2381fb48ee293",
+  "updatedAt": "2026-12-09T12:59:10Z",
+  "notes": "PEGAccess Broadcast Studio v7.1.0 — meetings scene shows real meetings only (no library programs), correct regular board nights and times, station monograms instead of the PEGAccess mark, next meeting in the header sponsor slot, and a smoother ticker."
 }
