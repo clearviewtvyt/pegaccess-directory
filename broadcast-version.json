@@ -1,6 +1,6 @@
 {
-  "latestVersion": "6.3.0",
+  "latestVersion": "6.5.0",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "updatedAt": "2026-12-08T16:40:00Z",
-  "notes": "ClearView Broadcast Studio v6.3.0 — latest packaged release."
+  "updatedAt": "2026-12-09T03:08:00Z",
+  "notes": "PEGAccess Broadcast Studio v6.5.0 — white-label PEGAccess branding, dynamic per-town theming, and signed Apple Silicon build."
 }
