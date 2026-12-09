@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.1.1",
+  "latestVersion": "7.1.2",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.1.1",
-  "asarSha256": "a5b7157d4ea8f79e20f47d4abd95c2a6c2409b03957fc7319a0052be1110ee2d",
-  "updatedAt": "2026-12-09T13:51:00Z",
-  "notes": "PEGAccess Broadcast Studio v7.1.1 — full Impeccable UX pass: station-adaptive WCAG AA studio chrome, Broadcast-Safe Record Guard for offline weather & Preview Lock, inline export destination readout, keyboard-accessible timeline/resizer & ARIA labels, unified Scene 8 Alert/Closings workflow, and clearer volunteer copy."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.1.2",
+  "asarSha256": "91d7b3684e24ec84fce0c64fc6223b5bebe3d8ca7e5162030ad712d4059c0639",
+  "updatedAt": "2026-12-09T14:01:10Z",
+  "notes": "PEGAccess Broadcast Studio v7.1.2 — fixes the Town Calendar external link so each PEGAccess town opens its own municipal calendar (e.g. Concord, Laconia, Rochester, Gorham, Manchester, Andover) instead of Wakefield."
 }
