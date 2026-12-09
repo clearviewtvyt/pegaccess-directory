@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.1.0",
+  "latestVersion": "7.1.1",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.1.0",
-  "asarSha256": "cab7fd8faa555e253b5631d423789adec9bc3c4d4424cad515f2381fb48ee293",
-  "updatedAt": "2026-12-09T12:59:10Z",
-  "notes": "PEGAccess Broadcast Studio v7.1.0 — meetings scene shows real meetings only (no library programs), correct regular board nights and times, station monograms instead of the PEGAccess mark, next meeting in the header sponsor slot, and a smoother ticker."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.1.1",
+  "asarSha256": "a5b7157d4ea8f79e20f47d4abd95c2a6c2409b03957fc7319a0052be1110ee2d",
+  "updatedAt": "2026-12-09T13:51:00Z",
+  "notes": "PEGAccess Broadcast Studio v7.1.1 — full Impeccable UX pass: station-adaptive WCAG AA studio chrome, Broadcast-Safe Record Guard for offline weather & Preview Lock, inline export destination readout, keyboard-accessible timeline/resizer & ARIA labels, unified Scene 8 Alert/Closings workflow, and clearer volunteer copy."
 }
