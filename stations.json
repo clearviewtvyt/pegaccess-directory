@@ -189,18 +189,34 @@
         {
           "id": "laconia-city-meetings",
           "label": "Laconia Main City Calendar",
-          "subtitle": "City Council, Heritage & Police Commission",
+          "subtitle": "City Council, Heritage & Boards",
           "type": "ical",
           "url": "https://www.laconianh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14",
           "webURL": "https://www.laconianh.gov/calendar.aspx?CID=14"
         },
         {
-          "id": "laconia-boards-calendar",
-          "label": "Laconia Boards & Commissions",
-          "subtitle": "Planning, Zoning & Conservation",
+          "id": "laconia-city-council",
+          "label": "Laconia City Council",
+          "subtitle": "Council Sessions & Public Hearings",
           "type": "ical",
-          "url": "https://www.laconianh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=47",
-          "webURL": "https://www.laconianh.gov/calendar.aspx?CID=14,47"
+          "url": "https://www.laconianh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34",
+          "webURL": "https://www.laconianh.gov/calendar.aspx?CID=34"
+        },
+        {
+          "id": "laconia-planning-board",
+          "label": "Laconia Planning Board & Site Review",
+          "subtitle": "Planning & Land Use",
+          "type": "ical",
+          "url": "https://www.laconianh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=36",
+          "webURL": "https://www.laconianh.gov/calendar.aspx?CID=36"
+        },
+        {
+          "id": "laconia-zoning-board",
+          "label": "Laconia Zoning Board",
+          "subtitle": "Zoning Board of Adjustment",
+          "type": "ical",
+          "url": "https://www.laconianh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23",
+          "webURL": "https://www.laconianh.gov/calendar.aspx?CID=23"
         }
       ],
       "weather": {
@@ -303,19 +319,35 @@
       "calendarSources": [
         {
           "id": "concord-city-council",
-          "label": "Concord City Council Meetings",
+          "label": "Concord City Council",
           "subtitle": "City Council & Finance Sessions",
           "type": "ical",
           "url": "https://www.concordnh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
           "webURL": "https://www.concordnh.gov/calendar.aspx?CID=25"
         },
         {
-          "id": "concord-all-calendars",
-          "label": "City of Concord Boards & Commissions",
-          "subtitle": "Planning, Zoning, Conservation & Committees",
+          "id": "concord-planning-board",
+          "label": "Concord Planning Board",
+          "subtitle": "Planning & Development",
           "type": "ical",
-          "url": "https://www.concordnh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
-          "webURL": "https://www.concordnh.gov/calendar.aspx"
+          "url": "https://www.concordnh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=42",
+          "webURL": "https://www.concordnh.gov/calendar.aspx?CID=42"
+        },
+        {
+          "id": "concord-zoning-board",
+          "label": "Concord Zoning Board",
+          "subtitle": "Zoning Board of Adjustment",
+          "type": "ical",
+          "url": "https://www.concordnh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=29",
+          "webURL": "https://www.concordnh.gov/calendar.aspx?CID=29"
+        },
+        {
+          "id": "concord-main-calendar",
+          "label": "Concord Main Calendar",
+          "subtitle": "Boards & Committees",
+          "type": "ical",
+          "url": "https://www.concordnh.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14",
+          "webURL": "https://www.concordnh.gov/calendar.aspx?CID=14"
         }
       ],
       "weather": {
@@ -843,11 +875,12 @@
       },
       "calendarSources": [
         {
-          "id": "cal-1",
-          "label": "Town Calendar",
+          "id": "andover-main-calendar",
+          "label": "Andover Town Calendar",
+          "subtitle": "Select Board, Planning, Zoning & Committees",
           "type": "ical",
-          "url": "https://andoverma.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
-          "webURL": "https://andoverma.gov/calendar.aspx"
+          "url": "https://andoverma.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14",
+          "webURL": "https://andoverma.gov/calendar.aspx?CID=14"
         }
       ],
       "weather": {

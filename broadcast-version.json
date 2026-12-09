@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.2.0",
+  "latestVersion": "7.2.1",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.2.0",
-  "asarSha256": "85c61fddf890634331cc5f9915d2c965387ef2f97b03725f8e18d0f56922556d",
-  "updatedAt": "2026-12-09T16:25:21.797Z",
-  "notes": "v7.2.0: True end-to-end 4K UHD & Retina HiDPI rendering, Meeting Night shortcuts & pinned Speaker Queue strip, offline vector QR codes on Scenes 5/6 & Slates, auto-publish 7-Day & Radar cards to PEGAccess iOS/Android, Multi-Town Hub Batch Export, and Per-Feed Calendar Health Inspector."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.2.1",
+  "asarSha256": "b2af9ce08c81bc5dba7c21bb51250e6f926529f4326a202dff29d43ab513a9c1",
+  "updatedAt": "2026-12-09T16:31:29.013Z",
+  "notes": "v7.2.1: Auto-scrape town calendars on startup, refresh stations.json feeds automatically, Cloudflare BrowserWindow fallback for Rochester/Gorham/Wakefield, and fixed Laconia/Concord/Andover CivicPlus calendar catIDs."
 }
