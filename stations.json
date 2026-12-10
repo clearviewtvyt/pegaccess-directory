@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T13:17:36Z",
+  "updatedAt": "2026-12-10T14:53:05Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -1109,6 +1109,121 @@
         {
           "type": "rss",
           "url": "https://www.wolfeboronh.us/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "biddeford-me-biddeford-public-access",
+      "stationName": "Biddeford Public Access",
+      "shortBrandName": "Biddeford Public Access",
+      "municipality": "Biddeford",
+      "state": "ME",
+      "zipCode": "04005",
+      "groupType": "municipal",
+      "tagline": "Biddeford, ME Community Media",
+      "websiteURL": "https://www.biddefordmaine.org/5878/Watch-Biddeford-Public-Access",
+      "municipalWebsiteURL": "https://www.biddefordmaine.org",
+      "agendaCenterURL": "https://biddefordme.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://lukestonge.github.io/pegaccess-directory/logos/biddeford-me-biddeford-public-access.jpg",
+        "logoURL": "https://lukestonge.github.io/pegaccess-directory/logos/biddeford-me-biddeford-public-access.jpg",
+        "symbolName": "tv",
+        "primaryHex": "#586977",
+        "secondaryHex": "#78B2D2",
+        "ambientTopHex": "#2C3541",
+        "ambientMidHex": "#21313F",
+        "ambientBottomHex": "#111620"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-6a56365de8d7585a7b3c58ac",
+          "name": "Channel 3",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/cob/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          },
+          "shortLabel": "Channel 3",
+          "subtitle": "Live Broadcast"
+        },
+        {
+          "id": "castus-6a56375fe8d7585a7b3c58b2",
+          "name": "Channel 85",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/cob/live/ch2/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          },
+          "shortLabel": "Channel 85",
+          "subtitle": "Live Broadcast"
+        }
+      ],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "biddefordme",
+        "archiveWebURL": "https://biddefordme.portal.civicclerk.com/",
+        "apiBaseURL": "https://biddefordme.api.civicclerk.com/v1"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-biddefordme",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://biddefordme.portal.civicclerk.com/",
+          "webURL": "https://biddefordme.portal.civicclerk.com/"
+        },
+        {
+          "id": "cal-2",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.biddefordmaine.org/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.biddefordmaine.org/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Biddeford, ME",
+        "latitude": 43.4926,
+        "longitude": -70.4534,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "mayor",
+          "aldermen",
+          "council"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "accounts"
+        ],
+        "School": [
+          "school",
+          "education"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.biddefordmaine.org/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
           "defaultCategory": "Town News"
         }
       ]
