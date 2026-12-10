@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.3.1",
+  "latestVersion": "7.6.0",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.3.1",
-  "asarSha256": "ca67dc663c4942c2ac1b6e6c98d6a300f1c3367a980fa25f5d01c9d5bdbeb9be",
-  "updatedAt": "2026-12-09T20:35:27Z",
-  "notes": "PEGAccess Broadcast Studio v7.3.1: the right panel is back to the 7.2.2 layout with switches in section headers and a Find a setting box (Cmd/Ctrl+K); the preview fills its frame with no black bars."
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.6.0",
+  "asarSha256": "83b8a0c3393f0e36353aba3a94e42a4cec34208d1b3cec34fbc7a273af9c309c",
+  "updatedAt": "2026-12-10T13:11:40Z",
+  "notes": "Merge pull request #28 from lukestonge/claude/cross-app-links"
 }
