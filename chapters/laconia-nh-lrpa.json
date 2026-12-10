@@ -1,6 +1,6 @@
 {
   "stationId": "laconia-nh-lrpa",
-  "updatedAt": "2026-12-09T22:17:35Z",
+  "updatedAt": "2026-12-10T14:48:02Z",
   "videos": {
     "6abc6437b8ef06000254114f": [
       {
@@ -560,6 +560,40 @@
       {
         "title": "Committee Reports",
         "startSeconds": 7524
+      }
+    ],
+    "6a5637fabbe25800028f26c8": [
+      {
+        "title": "Call to Order",
+        "startSeconds": 446
+      },
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 456
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 821
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 831
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1167
+      },
+      {
+        "title": "Committee Reports",
+        "startSeconds": 2166
+      },
+      {
+        "title": "Administrator Report",
+        "startSeconds": 2608
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 3463
       }
     ]
   }

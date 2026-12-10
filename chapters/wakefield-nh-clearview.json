@@ -1,6 +1,6 @@
 {
   "stationId": "wakefield-nh-clearview",
-  "updatedAt": "2026-12-10T13:51:53Z",
+  "updatedAt": "2026-12-10T14:29:18Z",
   "videos": {
     "6b12115aea2bd10002fc37dc": [
       {
@@ -524,6 +524,62 @@
       {
         "title": "Correspondence",
         "startSeconds": 4146
+      }
+    ],
+    "6ab474b941c1560002542965": [
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 1171
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 2306
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 4053
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 4308
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 4613
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 5720
+      }
+    ],
+    "6aa9d64202a6188533ed40f6": [
+      {
+        "title": "Old Business",
+        "startSeconds": 700
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1489
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 1576
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 1585
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 1768
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2660
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 2680
       }
     ]
   }

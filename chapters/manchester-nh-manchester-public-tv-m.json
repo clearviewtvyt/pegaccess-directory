@@ -1,6 +1,6 @@
 {
   "stationId": "manchester-nh-manchester-public-tv-m",
-  "updatedAt": "2026-12-09T14:44:25Z",
+  "updatedAt": "2026-12-10T15:04:36Z",
   "videos": {
     "6b1200381f327b0002b0b3a6": [
       {
@@ -122,6 +122,34 @@
       {
         "title": "Adjournment",
         "startSeconds": 3323
+      }
+    ],
+    "6b19fd0878855500028b3b8a": [
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 149
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 4592
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 7453
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 7537
+      }
+    ],
+    "6b19f588e2c5a40002381d37": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 212
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 1524
       }
     ]
   }
