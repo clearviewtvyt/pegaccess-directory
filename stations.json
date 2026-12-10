@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T02:57:09Z",
+  "updatedAt": "2026-12-10T13:17:36Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -42,6 +42,7 @@
         "tenantSlug": "clearviewtv",
         "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/696018444255e1e88a1c763a/home/recent",
         "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/696018444255e1e88a1c763a/home/featured",
+        "archiveFeedURL": "https://lukestonge.github.io/pegaccess-directory/vods/wakefield-nh-clearview.json",
         "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
         "archiveWebURL": "https://cloud.castus.tv/vod/clearviewtv?page=HOME",
         "requestHeaders": {
@@ -983,8 +984,7 @@
       ],
       "vodProvider": {
         "type": "youtube",
-        "archiveWebURL": "https://www.youtube.com/channel/UCMUtqU7MJVqCwbWNfBdSrxQ",
-        "channelID": "UCMUtqU7MJVqCwbWNfBdSrxQ"
+        "archiveWebURL": "https://www.youtube.com/channel/UCMUtqU7MJVqCwbWNfBdSrxQ"
       },
       "calendarSources": [],
       "weather": {
@@ -1057,8 +1057,7 @@
       "liveChannels": [],
       "vodProvider": {
         "type": "youtube",
-        "archiveWebURL": "https://www.youtube.com/@WACM-Wolfeboro",
-        "channelID": "UC5N_32r0_-c2UU1e_wUOfqw"
+        "archiveWebURL": "https://www.youtube.com/@WACM-Wolfeboro"
       },
       "calendarSources": [
         {
