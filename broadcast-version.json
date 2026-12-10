@@ -1,8 +1,8 @@
 {
-  "latestVersion": "7.7.0",
+  "latestVersion": "7.8.0",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.7.0",
-  "asarSha256": "729797c6db8765b50b4e61cd03fba12e00a388e004b0d0d76b9e90a6888e4cc3",
-  "updatedAt": "2026-12-10T13:36:21Z",
-  "notes": "Merge pull request #30 from lukestonge/claude/update-button"
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.8.0",
+  "asarSha256": "29a9f91f299db2dde106d7c8fd3ae7bac92c48915c9b95cbcc54830a8a627ee2",
+  "updatedAt": "2026-12-10T14:31:38Z",
+  "notes": "Merge pull request #32 from lukestonge/claude/broadcast-qol"
 }
