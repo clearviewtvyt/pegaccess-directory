@@ -1,6 +1,6 @@
 {
   "stationId": "wakefield-nh-clearview",
-  "updatedAt": "2026-12-09T21:46:21Z",
+  "updatedAt": "2026-12-10T13:51:53Z",
   "videos": {
     "6b12115aea2bd10002fc37dc": [
       {
@@ -506,6 +506,24 @@
       {
         "title": "Public Comment",
         "startSeconds": 1703
+      }
+    ],
+    "6b1a047fc0805700027ebac0": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 4
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1570
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 1604
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 4146
       }
     ]
   }
