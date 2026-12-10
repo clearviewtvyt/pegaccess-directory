@@ -1,0 +1,58 @@
+name: Build one town's full archive
+
+# Started from PEGAccess Studio ("Build full archive now" on a town's Live & VOD tab, functions/api/archive.js),
+# or by hand: Actions -> Build one town's full archive -> Run workflow. Collects the town's whole video list into
+# vods/<station id>.json right away instead of waiting for the nightly refresh. Same collector and the same
+# "never shrink a list by more than 20%" rule as daily-refresh.yml. The town must be in the published stations.json
+# with its archive address pointing at vods/<station id>.json (Studio fills that in).
+on:
+  workflow_dispatch:
+    inputs:
+      station_id:
+        description: 'Station ID (e.g. concord-nh-concord-tv)'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-archive
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Collect the full video list
+        env:
+          STATION_ID: ${{ inputs.station_id }}
+        run: |
+          if ! printf '%s' "$STATION_ID" | grep -Eq '^[a-z0-9][a-z0-9_-]{1,80}$'; then
+            echo "::error::Not a station id: $STATION_ID"; exit 1
+          fi
+          node scripts/refresh-archives.mjs --only="$STATION_ID" | tee refresh.log
+          if ! grep -Eq "^(updated|unchanged) +$STATION_ID " refresh.log; then
+            echo "::error::Nothing was built for $STATION_ID. Is it published, with its archive address set to vods/$STATION_ID.json?"
+            exit 1
+          fi
+
+      - name: Commit the archive
+        env:
+          STATION_ID: ${{ inputs.station_id }}
+        run: |
+          if [ -n "$(git status --porcelain vods)" ]; then
+            git config user.name "pegaccess-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add vods
+            git commit -m "Build full archive for $STATION_ID"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          else
+            echo "No archive changes."
+          fi
