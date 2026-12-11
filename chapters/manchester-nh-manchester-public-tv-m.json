@@ -1,6 +1,6 @@
 {
   "stationId": "manchester-nh-manchester-public-tv-m",
-  "updatedAt": "2026-12-10T15:04:36Z",
+  "updatedAt": "2026-12-11T02:56:57Z",
   "videos": {
     "6b1200381f327b0002b0b3a6": [
       {
@@ -150,6 +150,20 @@
       {
         "title": "New Business",
         "startSeconds": 1524
+      }
+    ],
+    "6b1aee980afcf20002b9f9b3": [
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 35
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 2660
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 3650
       }
     ]
   }
