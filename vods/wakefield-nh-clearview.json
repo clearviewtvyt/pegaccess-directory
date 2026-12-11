@@ -1,5 +1,15 @@
 [
  {
+  "id": "6b1b41ebc8f11c000281d59f",
+  "title": "Zoning Board December 10th, 2026",
+  "publishedAt": "2026-12-11T00:20:58.122Z",
+  "durationSeconds": 1031.578,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b1b41ebc8f11c000281d59f/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6b1b41ebc8f11c000281d59f?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b1b41ebc8f11c000281d59f/Default/Thumbnails/out_003.png",
+  "category": "ZBA"
+ },
+ {
   "id": "6b1a047fc0805700027ebac0",
   "title": "Selectmen December 9th, 2026",
   "publishedAt": "2026-12-10T01:46:37.951Z",
@@ -307,15 +317,6 @@
   "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6aabeef62c49fe00020bc00b?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6aabeef62c49fe00020bc00b/Default/Thumbnails/out_003.png",
   "category": "Budget"
- },
- {
-  "id": "6aa9d64202a6188533ed40f6",
-  "title": "School Board September 15th, 2026",
-  "publishedAt": "2026-09-15T23:13:58.591Z",
-  "durationSeconds": 2707.54,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6aa9d64202a6188533ed40f6/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6aa9d64202a6188533ed40f6?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6aa9d64202a6188533ed40f6/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6aa89b25aa3d402860c8fa0d",
@@ -648,6 +649,16 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2caa647978f65e73429d16/Default/Thumbnails/out_003.png"
  },
  {
+  "id": "6a2ca6ae8b3225479443af6a",
+  "title": "Zoning Board June 11th 26",
+  "category": "ZBA",
+  "publishedAt": "2026-06-13T00:13:45.790Z",
+  "durationSeconds": 2126.09,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca6ae8b3225479443af6a/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6a2ca6ae8b3225479443af6a?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca6ae8b3225479443af6a/Default/Thumbnails/out_003.png"
+ },
+ {
   "id": "6a2ca8288b3225479443affe",
   "title": "Planning Board June 4th 2026",
   "category": "Planning Board",
@@ -666,16 +677,6 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca83e8b3225479443b004/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6a2ca83e8b3225479443b004?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca83e8b3225479443b004/Default/Thumbnails/out_003.png"
- },
- {
-  "id": "6a2ca6ae8b3225479443af6a",
-  "title": "Zoning Board June 11th 26",
-  "category": "ZBA",
-  "publishedAt": "2026-06-13T00:13:45.790Z",
-  "durationSeconds": 2126.09,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca6ae8b3225479443af6a/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6a2ca6ae8b3225479443af6a?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca6ae8b3225479443af6a/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6a21ae0be620513d30017e4b",
